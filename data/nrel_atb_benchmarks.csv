@@ -1,0 +1,5 @@
+tech,capex_per_wdc,opex_fixed_per_kw,acres_per_mw
+Fixed-Tilt,1.05,17.0,5.5
+Single-Axis,1.22,18.0,7.0
+Bifacial SAT,1.28,18.5,7.0
+Unknown,1.22,18.0,7.0

@@ -1,0 +1,2749 @@
+plant_id,plant_name,state,total_gen_mwh,year
+141,Agua Fria,AZ,16.0,2018
+645,Big Bend,FL,2271.0,2018
+944,Geneseo,IL,81.0,2018
+960,North Ninth Street,IL,24.0,2018
+1172,Osage (IA),IA,49.685,2018
+1355,E W Brown,KY,831.0,2018
+2240,Lon Wright,NE,0.0,2018
+2854,Yankee Street,OH,44.086,2018
+2953,Mustang,OK,331.0,2018
+6074,Greenwood (MO),MO,230.0,2018
+8223,Springerville,AZ,1696.0,2018
+10029,General Electric Aircraft Engines,MA,109.0,2018
+10224,Merck Rahway Power Plant,NJ,9.0,2018
+10437,Sunray 2,CA,2777.234,2018
+10438,Sunray 3,CA,1731.326,2018
+10823,Deer Island Treatment Plant,MA,36.63,2018
+50061,San Diego State University,CA,83.0,2018
+50765,Stillwater Facility,NV,1875.173,2018
+54569,Bayville Central Facility,NJ,10.0,2018
+56228,Prescott Airport,AZ,315.13,2018
+56322,Wild Horse,WA,2.0,2018
+56481,SunE Alamosa,CO,826.849,2018
+56500,Western 102 Power Plant,NV,135.0,2018
+56568,Nellis Air Force Base Solar Array,NV,1276.779,2018
+56667,Lanai Solar-Electric Plant,HI,72.77,2018
+56768,CalRenew-1,CA,457.394,2018
+56813,CSU Fresno Solar Project,CA,60.059,2018
+56815,Denver Int Airport,CO,131.713,2018
+56862,Bolthouse S&P and Rowen Farms Solar,CA,87.535,2018
+56875,Sacramento Soleil LLC,CA,71.337,2018
+56877,Hall's Warehouse Solar Project,NJ,97.678,2018
+56883,Pennsauken Solar,NJ,120.973,2018
+56888,Warren County Solar,NJ,172.953,2018
+56889,PPL Renewable Energy Merck Solar,NJ,81.14,2018
+56900,Atlantic City Convention Center,NJ,171.827,2018
+56909,Gap Pacific Distribution Center,CA,88.461,2018
+56915,SAS Solar Farm,NC,171.751,2018
+56917,"Imperial Valley Solar, LLC",CA,22894.602,2018
+56922,WWRF Solar Plant,CO,153.551,2018
+56929,DeSoto Next Generation Solar Energy,FL,3107.003,2018
+56930,Space Coast Next Gen Solar Energy,FL,1162.825,2018
+56938,SunEdison LV Sutton Plant Site,NC,63.291,2018
+56939,NRG Solar Blythe LLC,CA,1962.832,2018
+56944,CM10,NV,929.709,2018
+56966,QVC Inc,NC,206.781,2018
+56993,MF Mesa Lane LLC,PA,191.03,2018
+56996,Solar Photovoltaic Project #02,CA,16.941,2018
+57004,SunEdison Walgreens Moreno Valley,CA,78.018,2018
+57005,Mariani Packing Vacaville Solar,CA,64.327,2018
+57006,Walgreens Woodland Distribution Center,CA,38.617,2018
+57007,SunEdison Ironwood State Prison,CA,102.804,2018
+57008,SunEdison Procter & Gamble Oxnard,CA,75.607,2018
+57009,Kohls San Bernardino Solar Facility,CA,47.063,2018
+57010,SunEdison Anheuser Busch Fairfield,CA,78.854,2018
+57011,Chuckawalla Valley State Prison,CA,70.965,2018
+57012,SunEdison Walmart Apple Valley DC,CA,108.139,2018
+57041,Vaca Dixon Solar Station,CA,188.85,2018
+57081,Calpine Vineland Solar LLC,NJ,301.453,2018
+57141,RV CSU Power LLC,CO,175.911,2018
+57191,Exelon Solar Chicago,IL,550.112,2018
+57197,Blue Wing Solar Energy Generation,TX,1659.364,2018
+57200,Shelby Solar Energy Generation Facility,NC,114.345,2018
+57202,Jacksonville Solar,FL,1171.041,2018
+57203,Wyandot Solar Farm,OH,523.771,2018
+57204,PSEG Hackettstown,NJ,128.442,2018
+57205,CM48,NV,4754.355,2018
+57216,Crayola Solar Project,PA,151.734,2018
+57217,Solar Photovoltaic Project #03,CA,50.544,2018
+57219,Solar Photovoltaic Project #05,CA,108.513,2018
+57220,Solar Photovoltaic Project #06,CA,137.753,2018
+57221,Solar Photovoltaic Project #07,CA,178.827,2018
+57222,Solar Photovoltaic Project #08,CA,118.121,2018
+57223,Solar Photovoltaic Project #09,CA,38.383,2018
+57224,Solar Photovoltaic Project #10,CA,37.781,2018
+57225,Solar Photovoltaic Project #11,CA,295.462,2018
+57227,Solar Photovoltaic Project #13,CA,224.544,2018
+57229,Solar Photovoltaic Project #15,CA,195.862,2018
+57230,Solar Photovoltaic Project #16,CA,16.523,2018
+57231,Solar Photovoltaic Project #17,CA,178.224,2018
+57232,Solar Photovoltaic Project #18,CA,105.495,2018
+57236,Solar Photovoltaic Project #23,CA,199.805,2018
+57237,Solar Photovoltaic Project #22,CA,118.213,2018
+57243,Cimarron Solar Facility,NM,3281.978,2018
+57245,Solar Photovoltaic Project #26,CA,348.931,2018
+57246,Solar Photovoltaic Project #27,CA,131.672,2018
+57247,Solar Photovoltaic Project #28,CA,232.85,2018
+57254,Victor Valley CC CPV Solar,CA,51.751,2018
+57256,PA Solar Park,PA,730.457,2018
+57265,Dorchester Solar Site,MA,72.671,2018
+57269,Haverhill Solar Power Project,MA,56.36,2018
+57270,NEDC Solar Site,MA,48.253,2018
+57280,Aqua Ingrams Mill,PA,68.341,2018
+57295,Alpine Solar,CA,7502.26,2018
+57305,Adelanto Solar Project,CA,725.612,2018
+57306,Pine Tree Solar Project,CA,680.455,2018
+57308,Maclay Solar Project,CA,54.768,2018
+57309,Pacific Cruise Ship Terminals Berth 93,CA,1.207,2018
+57310,1420 Coil Av #C,CA,99.274,2018
+57311,Occidental College Solar Project,CA,85.074,2018
+57313,Metro Support Services Center Solar,CA,69.108,2018
+57314,Los Angeles Harbor College,CA,129.676,2018
+57317,San Luis Valley Solar Ranch,CO,4030.079,2018
+57318,Copper Crossing Solar LLC,AZ,2848.164,2018
+57321,Mayberry Solar LLC,NC,97.102,2018
+57330,Kent County Wastewater Treatment Solar,DE,94.993,2018
+57334,DE Solar 10240 Old Dowd Rd,NC,133.75,2018
+57335,DE Solar 657 Brigham Rd,NC,135.241,2018
+57336,DE Solar 1725 Drywall Dr,NC,93.315,2018
+57337,Dover Sun Park,DE,1076.759,2018
+57338,Roadrunner Solar,NM,2568.01,2018
+57340,Panoche Valley Solar Farm,CA,7127.0,2018
+57341,Silver Lake Solar Farm,NJ,138.102,2018
+57352,Trenton Solar Farm,NJ,87.128,2018
+57359,Avenal Park,CA,489.512,2018
+57360,Sun City Project LLC,CA,1723.575,2018
+57361,Sand Drag LLC,CA,1641.704,2018
+57362,Morgantown Solar Park,PA,126.721,2018
+57363,510 REPP One,NC,127.261,2018
+57367,Pocono Solar Project,PA,154.697,2018
+57368,Cogentrix of Alamosa,CO,3068.352,2018
+57369,Questa Solar Facility,NM,101.002,2018
+57372,Bellevue Solar Project,OR,80.307,2018
+57373,Agua Caliente Solar Project,AZ,50151.0,2018
+57377,Greater Sandhill I,CO,2460.939,2018
+57378,AV Solar Ranch One,CA,36279.0,2018
+57381,Linden Solar Farm,NJ,229.557,2018
+57382,Yardville Solar Farm,NJ,297.303,2018
+57383,WEA Texas Bayonne,NJ,117.0,2018
+57384,Matrix Buildings A&B (Perth Amboy) Solar,NJ,180.481,2018
+57390,GSK York RDC Solar Facility,PA,159.38,2018
+57392,UASTP I,AZ,170.416,2018
+57397,Dow Jones South Brunswick Solar,NJ,237.5,2018
+57402,Taylorsville Solar LLC,NC,108.058,2018
+57412,Knouse Solar Project 1,PA,222.857,2018
+57422,Yolo County Solar Project,CA,86.745,2018
+57435,Solar Star North Carolina II LLC,NC,631.974,2018
+57438,"Solar Park Gainesville, LLC",FL,151.035,2018
+57439,California Valley Solar Ranch,CA,31404.246,2018
+57441,Solar Photovoltaic Project #42,CA,344.381,2018
+57442,Silver State Solar Power North,NV,5601.223,2018
+57448,Pilesgrove,NJ,1520.243,2018
+57455,NRG Solar Borrego I,CA,3179.815,2018
+57458,145 Talmadge Solar,NJ,274.188,2018
+57461,"Martins Creek Solar NC, LLC",NC,77.424,2018
+57462,Napoleon Solar I,OH,470.293,2018
+57465,Romark PA Solar,PA,94.655,2018
+57471,Murray Hill Solar,NJ,89.143,2018
+57473,Dartmouth Solar,MA,103.302,2018
+57481,Chittenden County Solar Partners,VT,113.434,2018
+57485,Flemington Solar,NJ,696.494,2018
+57486,Frenchtown I Solar,NJ,253.266,2018
+57487,Frenchtown II Solar,NJ,240.997,2018
+57488,Lebanon Solar,NJ,160.387,2018
+57490,Imperial Solar Energy Center South,CA,12738.985,2018
+57491,Imperial Solar Energy Center West,CA,17509.729,2018
+57494,Masser Farms Realty Solar,PA,65.495,2018
+57497,Stroud Solar Station,CA,1732.995,2018
+57498,Five Points Solar Station,CA,1331.994,2018
+57499,Westside Solar Station,CA,1332.411,2018
+57506,FRV SI Transport Solar LP,CA,75.422,2018
+57507,RV CSU Power II LLC,CO,229.239,2018
+57509,Carson Solar I,CO,85.336,2018
+57519,Trexlertown Solar Array North and South,PA,121.327,2018
+57521,Giffen,CA,879.426,2018
+57522,Cantua Solar Station,CA,1959.676,2018
+57523,Huron Solar Station,CA,1917.44,2018
+57524,Roger Road WWTP,AZ,80.859,2018
+57525,Kapaa Photovoltaic Project,HI,87.521,2018
+57534,Solar Photovoltaic Project #32,CA,104.197,2018
+57535,Solar Photovoltaic Project #33,CA,72.033,2018
+57540,Solar Photovoltaic Project #44,CA,446.258,2018
+57554,AFA Solar Farm,CO,612.083,2018
+57556,La Senita,AZ,124.413,2018
+57559,Sunset Reservoir North Basin,CA,320.477,2018
+57560,Chino Solar Valley,AZ,2534.798,2018
+57561,Cotton Center Solar,AZ,2092.068,2018
+57562,Paloma Solar,AZ,2152.855,2018
+57563,Hyder Solar,AZ,2148.249,2018
+57565,"RP-Orlando, LLC",FL,619.255,2018
+57567,Albuquerque Solar Energy Center,NM,222.029,2018
+57571,Los Lunas Solar Energy Center,NM,776.738,2018
+57574,ETS Ewing Solar Facility,NJ,107.577,2018
+57575,Deming Solar Energy Center,NM,1045.868,2018
+57576,Las Vegas Solar Energy Center,NM,505.581,2018
+57577,Alamogordo Solar Energy Center,NM,575.666,2018
+57579,Robert O Schulz Solar Farm,CA,128.145,2018
+57580,Broadridge Cogen,CA,0.0,2018
+57588,Matrix Stults Road Solar Facility,NJ,195.002,2018
+57589,Long Island Solar Farm LLC,NY,2938.0,2018
+57591,"Hatch Solar Energy Center I, LLC",NM,571.258,2018
+57640,500 Virginia Solar,PA,65.672,2018
+57645,City & County of Denver at Denver Int'l,CO,364.896,2018
+57646,McCormick & Co. Inc. at Belcamp,MD,150.22,2018
+57647,"Toys R Us- DE, Inc. at Mt. Olive, NJ",NJ,283.199,2018
+57650,Regulus Solar Project,CA,7544.588,2018
+57651,Adobe Solar,CA,2332.787,2018
+57652,Yamhill Solar LLC,OR,55.046,2018
+57655,Bakersfield College Solar 01,CA,95.423,2018
+57656,"Temescal Canyon RV, LLC",CA,102.153,2018
+57657,Avra Valley Solar,AZ,4103.509,2018
+57660,Vineland Mays Landing Solar,NJ,376.548,2018
+57661,Manalapan Village Solar,NJ,234.359,2018
+57662,McGraw Hill Solar,NJ,980.106,2018
+57667,Seabrook Solar Plant,NJ,579.966,2018
+57668,CASD Solar,PA,0.06,2018
+57669,SMUD at Grundman,CA,1538.111,2018
+57670,SMUD at Van Conett,CA,258.1,2018
+57671,SMUD at Fleshman,CA,255.874,2018
+57673,Macys Goodyear,AZ,300.044,2018
+57674,Indian Orchard PV Facility,MA,128.79,2018
+57676,Silver Lake Solar Photovoltaic Facility,MA,95.633,2018
+57677,"Murphy Farm Power, LLC",NC,81.685,2018
+57680,Arlington Valley Solar Energy II,AZ,19055.843,2018
+57681,City of Boulder WWTP,CO,66.349,2018
+57682,City of Madera WWTP,CA,77.184,2018
+57683,"Staples La Mirada, CA",CA,72.96,2018
+57685,Rinehart,FL,0.0,2018
+57687,"CS Murphy Point, LLC",NC,83.239,2018
+57692,DOE Golden NWTC Load Side,CO,0.0,2018
+57694,DOE Golden NREL Main Campus,CO,145.356,2018
+57695,Topaz Solar Farm,CA,80861.0,2018
+57697,Aerojet I,CA,233.361,2018
+57698,Aerojet II,CA,180.637,2018
+57699,Webberville Solar Project,TX,4356.445,2018
+57707,Mesquite Solar 1,AZ,23597.985,2018
+57708,Catalina Solar LLC,CA,12312.315,2018
+57722,North Palm Springs 4A,CA,191.219,2018
+57723,"Johnson Matthey, Inc. Solar",NJ,379.157,2018
+57724,NJMC Landfill,NJ,211.716,2018
+57726,Summit Associates,NJ,129.506,2018
+57727,BlackRock-Matrix,NJ,212.014,2018
+57728,Mill Creek Solar,NJ,297.067,2018
+57733,Benjamin Moore & Co. Solar,NJ,111.193,2018
+57734,Cherry Hill,NJ,79.92,2018
+57736,SPS1 Dollarhide,NM,913.533,2018
+57737,SPS2 Jal,NM,1004.938,2018
+57738,SPS3 Lea,NM,982.475,2018
+57739,SPS4 Monument,NM,1057.334,2018
+57740,SPS5 Hopi,NM,1035.856,2018
+57742,Vineland Headquarters,NJ,83.63,2018
+57743,North Palm Springs 1A,CA,133.111,2018
+57745,The City of Vineland at West Vineland,NJ,220.725,2018
+57746,The City of Vineland at North Vineland,NJ,336.658,2018
+57747,FedEx Field Solar Facility,MD,119.109,2018
+57750,Maple Solar,NJ,242.241,2018
+57753,SMUD at Lawrence,CA,83.356,2018
+57758,Mount Saint Mary's,MD,1186.0,2018
+57764,Naval Air Weapons Station China Lake,CA,1245.015,2018
+57765,Arizona Western College PV,AZ,508.461,2018
+57768,Longwood Gardens,PA,109.237,2018
+57772,Perdue Bridgeville Photovoltaic,DE,96.393,2018
+57773,Palo Verde College,CA,99.786,2018
+57775,Kingman 1,AZ,0.0,2018
+57776,FedEx Woodbridge,NJ,133.894,2018
+57777,RE Dillard 1,CA,266.036,2018
+57778,RE Kammerer 1,CA,547.018,2018
+57779,RE Dillard 2,CA,196.232,2018
+57780,RE Kammerer 2,CA,566.79,2018
+57781,RE Dillard 3,CA,280.888,2018
+57782,RE Kammerer 3,CA,559.457,2018
+57783,RE Bruceville 1,CA,529.94,2018
+57784,RE Bruceville 2,CA,552.911,2018
+57785,RE Bruceville 3,CA,551.336,2018
+57790,RE Bagdad Solar I LLC,AZ,1952.871,2018
+57795,RE Ajo 1 LLC,AZ,576.297,2018
+57796,Golden Springs Building C-1,CA,83.356,2018
+57797,Golden Springs Building D,CA,89.947,2018
+57799,"ISH Solar Central, LLC",NJ,86.476,2018
+57805,William Paterson University,NJ,162.521,2018
+57815,Titusville Solar,NJ,234.951,2018
+57816,RE McKenzie 1,CA,545.347,2018
+57817,RE McKenzie 2,CA,574.632,2018
+57818,RE McKenzie 3,CA,579.461,2018
+57819,RE McKenzie 4,CA,571.477,2018
+57820,RE McKenzie 5,CA,578.206,2018
+57821,RE McKenzie 6,CA,572.962,2018
+57827,Dinuba Wastewater Treatment Plant,CA,84.1,2018
+57831,Heliocentric,CA,136.915,2018
+57836,L-8 Solar Project,CA,129.49,2018
+57838,Dartmouth II Solar,MA,153.303,2018
+57840,ISH Solar Hospital SDMC,CA,64.468,2018
+57841,ISH Solar Hospital Downey,CA,65.814,2018
+57848,WC Landfill Energy LLC,NJ,82.624,2018
+57849,Green Acres Solar Facility 1,CA,294.906,2018
+57850,Green Acres Solar Facility 2,CA,100.762,2018
+57856,Univ of California San Diego Solar,CA,162.073,2018
+57859,Moapa Southern Paiute,NV,30482.0,2018
+57860,Industry MetroLink PV 1,CA,132.417,2018
+57863,McKee City Solar Phase 2,NJ,183.8,2018
+57864,Stockton Athletic Center,NJ,75.099,2018
+57868,L'Oreal Piscataway,NJ,145.926,2018
+57869,Heller Industrial Parks,NJ,187.711,2018
+57870,Castle Rock Vineyards,CA,81.963,2018
+57871,2555 E Olympic Bl,CA,61.264,2018
+57879,Perdue Salisbury Photovoltaic,MD,81.87,2018
+57882,Baldock Solar Highway,OR,92.729,2018
+57883,Queen Creek Solar Farm,AZ,2817.914,2018
+57891,Guernsey Solar Station,CA,2029.017,2018
+57892,Gates Solar Station,CA,2010.172,2018
+57895,Improvement Dst No. 4,CA,68.179,2018
+57900,Solar Photovoltaic Project #48,CA,364.433,2018
+57904,San Antonio West Solar Rooftop,CA,131.208,2018
+57912,Grand Ridge Solar Farm,IL,1749.0,2018
+57930,Arzon Solar UASTP Solar Power Station,AZ,5.459,2018
+57931,Holyoke Solar Cooperative at Mueller,MA,183.208,2018
+57933,Solar Star California II LLC,CA,87.348,2018
+57934,Douglas Solar,MA,150.731,2018
+57939,Walmart Casa Grande,AZ,82.108,2018
+57941,Town of Uxbridge MA at Commerce Dr,MA,127.479,2018
+57942,Town of Norfolk MA at Medway Branch,MA,92.09,2018
+57948,NJ Oak Solar Plant,NJ,817.228,2018
+57951,Shore Point Solar,NJ,70.473,2018
+57959,Desert Green Solar Farm LLC,CA,625.873,2018
+57970,Butte College Main Campus Solar,CA,256.615,2018
+57982,Meridian Vineyards,CA,77.184,2018
+57985,SunE EPE2 LLC,NM,1385.551,2018
+57986,SunE EPE1 LLC,NM,1205.594,2018
+57989,Groveland Solar,MA,209.712,2018
+57990,Shrewsbury Solar,MA,191.556,2018
+57992,Boston Scientific Solar,MA,72.671,2018
+57993,"Desert Sunlight 300, LLC",CA,33645.366,2018
+57994,Apple Data Center PV,NC,2563.331,2018
+57997,Foothills Solar Plant,AZ,5289.594,2018
+58002,Alpaugh North,CA,2256.02,2018
+58003,Alpaugh 50,CA,5652.674,2018
+58006,Salt Palace Solar Gen Plant,UT,118.122,2018
+58009,SunE CPS3 LLC,TX,1250.366,2018
+58010,WSMR I,NM,392.389,2018
+58011,IKEA Savannah 490,GA,70.077,2018
+58012,IKEA Tampa 042,FL,118.0,2018
+58013,IKEA Round Rock 027,TX,120.0,2018
+58014,IKEA Perryville 460,MD,354.062,2018
+58015,IKEA College Park 411,MD,91.263,2018
+58016,IKEA Westhampton 061,NJ,135.199,2018
+58017,Copper Mountain Solar 2,NV,17435.277,2018
+58027,SunE CPS2 LLC,TX,1274.045,2018
+58028,IKEA Tejon 345,CA,133.344,2018
+58029,Constellation New Energy Inc,NJ,339.561,2018
+58030,Reeves Station Rd East,NJ,477.25,2018
+58032,Padelford Solar,MA,159.518,2018
+58034,Nickel 1 Solar Facility,CA,132.972,2018
+58036,Riverside Renewable Energy LLC,NJ,570.365,2018
+58037,Buckeye Union HS District 201,AZ,396.442,2018
+58039,Axium Modesto Solar,CA,2967.106,2018
+58040,United Stationers Supply Solar Electric,NJ,221.973,2018
+58042,Black Mountain Solar LLC,AZ,1198.651,2018
+58049,Jordache Enterprises Solar,NJ,0.0,2018
+58056,MillerCoors Irwindale Brewery,CA,359.0,2018
+58062,Imperial Valley Solar Company 1 LLC,CA,2038.205,2018
+58064,Laredo Bus Facility Solar Canopies,GA,90.168,2018
+58068,SunE CPS1 LLC,TX,1237.499,2018
+58070,Mercer Mall,NJ,88.018,2018
+58073,SEPV 1,CA,246.312,2018
+58074,SEPV 2,CA,231.089,2018
+58076,Edwards Air Force Base,CA,103.963,2018
+58082,AMP Napoleon Solar Facility,OH,150.007,2018
+58086,Intel Folsom,CA,76.394,2018
+58090,Middlesex Apple Orchard Solar,NJ,417.031,2018
+58091,Keystone Solar,PA,418.689,2018
+58093,BBB Corporate Headquarters,NJ,81.675,2018
+58094,Christmas Tree Shops DC Burlington NJ,NJ,167.144,2018
+58095,Harmon DC Totowa NJ,NJ,97.263,2018
+58096,Bed Bath & Beyond DC Port Reading NJ,NJ,135.494,2018
+58097,Green Meadows,MA,247.772,2018
+58118,La Joya Del Sol,CA,144.389,2018
+58119,Depot Park Solar System,CA,282.353,2018
+58123,Wakefern Food Corp,NJ,158.075,2018
+58131,Outback Solar At Christmas Valley,OR,462.444,2018
+58134,Oberlin Spear Point Solar One,OH,107.325,2018
+58135,Washington White Post Solar LLC,NC,1444.426,2018
+58144,SVEP Solar Project Company,VT,82.438,2018
+58145,Williamstown Solar,VT,89.423,2018
+58147,Prescott Solar Plant,AZ,828.025,2018
+58148,RE Kansas South LLC,CA,2278.437,2018
+58149,TA-High Desert LLC,CA,2606.156,2018
+58150,Black Cap Solar Plant,OR,189.937,2018
+58164,Slayton Solar,MN,126.479,2018
+58169,CSUF Trigeneration,CA,172.0,2018
+58170,Crafton Hills College Solar Farm,CA,37.262,2018
+58171,Prairie Fire,AZ,468.145,2018
+58174,Wilson Solar,MA,132.77,2018
+58178,M. G. Emmett J. Bean Federal Center,IN,45.211,2018
+58187,180 Raritan Solar,NJ,141.422,2018
+58202,RE Victor Phelan Solar One LLC,CA,2190.346,2018
+58204,Grassland 3&4 Solar Project,CA,219.854,2018
+58206,West Gates Solar Station,CA,1007.106,2018
+58210,NFM Solar Power LLC,MA,79.662,2018
+58213,Saddle Mountain Solar I,AZ,1963.278,2018
+58214,West Greenwich Solar,RI,95.382,2018
+58217,Grassland 1&2 Solar Project,CA,220.274,2018
+58226,Newberry Solar 1 LLC,CA,138.032,2018
+58227,SEPV9 Power Plant,CA,1141.933,2018
+58228,Milford Solar Farm,DE,1247.847,2018
+58231,Lincoln Financial Field,PA,166.136,2018
+58232,Tahquitz High School,CA,81.595,2018
+58234,SEPV 8,CA,1580.209,2018
+58239,Kent County-Kennedyville,MD,105.053,2018
+58240,Kit Carson,NM,159.052,2018
+58241,Rock Hall,MD,111.116,2018
+58243,Kent County - Worton Complex,MD,110.582,2018
+58244,West Valley High School Solar,CA,65.256,2018
+58248,Pierce College,CA,140.026,2018
+58249,VA Sepulveda Ambulatory Care Center,CA,200.407,2018
+58253,CBS Television City,CA,81.919,2018
+58256,Los Alamos PV Site,NM,125.0,2018
+58259,Kalaeloa Solar Two,HI,565.953,2018
+58261,FAA NorCal TRACON,CA,75.651,2018
+58262,Badger 1,AZ,2299.957,2018
+58270,Acushnet AD Makepeace,MA,263.888,2018
+58271,Acushnet Hawes Reed Road,MA,81.41,2018
+58272,Easthampton Landfill-City of Easthampton,MA,109.614,2018
+58273,South Robeson Farm,NC,577.743,2018
+58274,Raeford Farm,NC,595.055,2018
+58275,Mass Midstate Solar 3,MA,285.781,2018
+58276,Mass Midstate Solar 2,MA,315.636,2018
+58279,Mass Midstate Solar 1,MA,308.5,2018
+58280,Millbury Solar,MA,209.858,2018
+58282,Leicester One MA Solar LLC,MA,308.791,2018
+58283,Freetown Solar,MA,347.094,2018
+58289,Venable Solar 1,CA,159.66,2018
+58290,Venable Solar 2,CA,159.01,2018
+58292,Jewish Community Center PV,AZ,124.756,2018
+58293,Paradise Valley H.S. PV,AZ,147.499,2018
+58304,Kingsburg Solar,CA,326.606,2018
+58305,PCIP Solar,NC,114.209,2018
+58306,Exeter Solar,CA,312.634,2018
+58307,Ivanhoe Solar,CA,297.414,2018
+58308,Lindsay Solar,CA,335.934,2018
+58309,Porterville Solar,CA,311.66,2018
+58311,Chadbourn Farm,NC,629.135,2018
+58312,Warrenton Farm,NC,479.561,2018
+58313,Mocksville Farm,NC,587.617,2018
+58314,Belwood Farm,NC,485.781,2018
+58315,Arndt Farm,NC,578.083,2018
+58316,Railroad Farm,NC,574.838,2018
+58317,Watts Farm,NC,567.871,2018
+58318,Farrington Farm,NC,83.782,2018
+58319,"Patua Acquisition Project, LLC",NV,1283.375,2018
+58323,Shannon Farm,NC,575.647,2018
+58329,UMMS at Pocomoke,MD,322.089,2018
+58332,Haynes Farm,NC,542.311,2018
+58333,Lenoir Farm,NC,564.491,2018
+58334,Lenoir Farm 2,NC,547.249,2018
+58335,Marshville Farm,NC,473.405,2018
+58336,Mile Farm,NC,571.184,2018
+58337,Moore Solar Farm,NC,542.919,2018
+58338,Moorings Farm,NC,524.053,2018
+58339,New Bern Farm,NC,531.153,2018
+58340,Roxboro Farm,NC,538.929,2018
+58341,White Cross Farm,NC,547.112,2018
+58342,Wilson Farm 1,NC,521.349,2018
+58343,Yanceyville Farm,NC,560.568,2018
+58344,AM Best Farm,NC,558.066,2018
+58345,Mt Olive Farm 2,NC,597.42,2018
+58346,Dibrell Farm,NC,573.281,2018
+58347,Rock Farm,NC,598.367,2018
+58348,Two Lines Farm,NC,573.956,2018
+58349,Bolton Farm,NC,590.726,2018
+58350,McCallum Farm,NC,572.944,2018
+58354,Radiance Solar 4,CA,153.625,2018
+58355,Radiance Solar 5,CA,154.647,2018
+58356,The Lawrenceville School Solar Facility,NJ,478.614,2018
+58357,Amazon,NJ,308.211,2018
+58358,North Jersey Media Group Solar Facility,NJ,317.694,2018
+58359,Corning Pharmaceutical Glass,NJ,198.972,2018
+58360,Atlantic Coast Freezers Solar Facility,NJ,175.443,2018
+58361,Williams-Sonoma Solar Facility,NJ,243.188,2018
+58362,Quittacas Pond Solar,MA,242.869,2018
+58366,Atwell Island,CA,1846.198,2018
+58370,Gridley Main,CA,90.828,2018
+58371,Gridley Main Two,CA,179.245,2018
+58373,White River Solar,CA,2407.651,2018
+58374,Corcoran Solar,CA,2345.967,2018
+58376,Oakley Solar Project,CA,105.449,2018
+58381,Bryan Solar Field,OH,102.305,2018
+58383,Hyder II,AZ,2107.422,2018
+58385,Northbridge Solar,MA,153.498,2018
+58386,CU Solar Plant,OH,88.413,2018
+58387,CES Sterling LLC,MA,142.382,2018
+58388,Solar Star 1,CA,44314.0,2018
+58389,Solar Star 2,CA,38743.0,2018
+58391,IND Community Solar Farm 1st Phase,IN,529.676,2018
+58398,Heber Solar,CA,1190.39,2018
+58401,Volkswagen Solar System,TN,676.535,2018
+58402,Solar Star New Jersey NJ LLC,NJ,116.23,2018
+58403,Bellingham PV,MA,201.314,2018
+58408,Maryland Solar,MD,2123.0,2018
+58410,Marshfield PV,MA,228.84,2018
+58411,Orange PV,MA,126.508,2018
+58412,Maynard PV,MA,59.467,2018
+58417,Lone Valley Solar Park I LLC,CA,1119.284,2018
+58418,Victor Dry Farm Ranch A,CA,467.792,2018
+58419,Victor Dry Farm Ranch B,CA,471.691,2018
+58422,CSU Northridge Plant,CA,52.542,2018
+58423,Southbridge PV,MA,169.615,2018
+58430,Centinela Solar Energy,CA,21294.066,2018
+58431,West Tennessee Solar Farm,TN,291.498,2018
+58443,Martin Limestone Solar Array,PA,79.424,2018
+58445,Arrache 4006,CA,128.608,2018
+58446,Arrache 4013,CA,197.531,2018
+58447,Arrache 8083,CA,198.273,2018
+58448,Nunn,CA,122.299,2018
+58449,Rutan,CA,185.046,2018
+58450,Vinam,CA,192.891,2018
+58451,Ma,CA,201.568,2018
+58452,Horn,CA,192.984,2018
+58453,Dixon Dairy Road Solar,NC,458.735,2018
+58454,Watts 3115,CA,178.874,2018
+58462,McCoy Solar Energy Project,CA,32530.86,2018
+58463,Herbert Farm Solar,MD,538.922,2018
+58467,Campo Verde Solar,CA,15154.57,2018
+58473,Bruce A Henry Solar Farm,DE,413.817,2018
+58477,Las Vegas WPCF Solar Plant,NV,277.561,2018
+58479,SEV NM Phase 2,NM,211.135,2018
+58480,Plymouth Solar LLC,NC,609.729,2018
+58481,CSU Pueblo,CO,95.918,2018
+58482,"Azalea Solar, LLC",GA,872.421,2018
+58483,Tinton Falls Solar Farm,NJ,1481.123,2018
+58485,Upson Rocky Creek Solar Plant,GA,69.937,2018
+58486,"Picture Rocks Solar, LLC",AZ,2987.477,2018
+58487,Granville Solar PV Power Project,NC,315.921,2018
+58488,"Bryan Solar, LLC",TX,1860.513,2018
+58489,Apex Solar PV Power Project,NV,2464.978,2018
+58490,Spectrum Solar PV Power Project,NV,3950.995,2018
+58491,"Sandy Cross Solar, LLC",NC,125.23,2018
+58492,"Ararat Rock Solar, LLC",NC,379.617,2018
+58493,"Progress Solar 1, LLC",NC,410.994,2018
+58494,"Progress Solar II, LLC",NC,388.679,2018
+58495,"Progress Solar III, LLC",NC,398.685,2018
+58496,Lincoln Solar,IN,94.235,2018
+58498,Rosamond One,CA,2775.052,2018
+58499,Rosamond Two,CA,2277.601,2018
+58500,Rio Grande Solar,CA,529.751,2018
+58501,Gillespie 1,AZ,2365.121,2018
+58502,Columbia 3,CA,1168.667,2018
+58504,Livingston Solar Farm,NJ,80.965,2018
+58505,Livingston Solar Canopies,NJ,366.533,2018
+58506,Chuckawalla Solar,CA,406.201,2018
+58508,Bear Creek Solar,CA,156.27,2018
+58509,Vintner Solar,CA,172.097,2018
+58510,Kettleman Solar Project,CA,103.547,2018
+58512,Cornerstone Power Vineland I LLC,NJ,273.714,2018
+58513,Ironwood Solar LLC,CA,439.76,2018
+58514,Desert Hot Springs Solar,CA,289.056,2018
+58515,Chattanooga Metropolitan Airport Solar,TN,136.528,2018
+58516,Union HS at Casa Grande,AZ,183.04,2018
+58517,Vista Grande HS at Casa Grande,AZ,172.861,2018
+58519,Alethea I,NJ,185.874,2018
+58520,Otero Solar,NM,932.106,2018
+58521,Manzano Solar,NM,966.499,2018
+58522,Madera Community Hospital,CA,97.096,2018
+58524,Neuse River Solar Farm,NC,99.133,2018
+58525,City of Hayward WWTP,CA,101.412,2018
+58527,Crown Cooling Facility,CA,30.261,2018
+58528,Garnet Solar Generation Station I LLC,CA,390.329,2018
+58529,Progress Manis I,NC,205.769,2018
+58531,North Carolina Solar Bethea I,NC,205.769,2018
+58534,Westford Solar Park,MA,249.47,2018
+58535,Pickering Solar,PA,101.826,2018
+58536,Cornerstone Power Holmdel LLC,NJ,219.245,2018
+58537,OCI Alamo Solar I,TX,4825.514,2018
+58538,PCSP3 Airport,NC,273.926,2018
+58539,Lake Pleasant WTP,AZ,840.819,2018
+58540,Silver City WWTP PV Project,NM,93.896,2018
+58541,SunGen Sharon 1 LLC,VT,93.689,2018
+58542,"Desert Sunlight 250, LLC",CA,28772.097,2018
+58543,"Gilbert Solar Facility I, LLC",AZ,231.771,2018
+58544,Mountain View Solar,NV,2579.893,2018
+58545,Community Solar 1,CA,544.418,2018
+58547,SMPA Solar 1 Community Solar,CO,101.52,2018
+58549,Port Allen Solar,HI,634.224,2018
+58550,Owens Corning at Bethlehem,NY,185.993,2018
+58552,"Indy Solar I, LLC",IN,619.293,2018
+58553,"Indy Solar III, LLC",IN,551.156,2018
+58554,"Somers Solar Center, LLC",CT,336.22,2018
+58556,"Indy Solar II, LLC",IN,633.023,2018
+58561,Merrimac Solar,MA,107.672,2018
+58564,Frenchtown III Solar,NJ,700.048,2018
+58568,Cottage Street Solar Facility,MA,217.0,2018
+58569,Paradise Solar Energy Center,NJ,443.941,2018
+58572,Lakeland Solar Energy LLC,GA,277.295,2018
+58576,GSE NM1,NM,239.045,2018
+58578,Sonora 1,CA,169.731,2018
+58581,Oltmans SCE at Champagne,CA,87.58,2018
+58582,Oltmans SCE at Jurupa,CA,141.928,2018
+58583,Forbes Street Solar,RI,165.978,2018
+58584,Princeton University Cogeneration,NJ,349.0,2018
+58585,Sierra Nevada Brewing Co,CA,114.453,2018
+58586,Town of East Bridgewater CSG,MA,107.188,2018
+58588,Sue Cleveland High School,NM,118.017,2018
+58589,Rio Rancho High School,NM,125.747,2018
+58590,Cascade Solar,CA,2286.28,2018
+58592,Solar Gen 2,CA,17871.931,2018
+58598,Beryl Solar Plant,UT,325.728,2018
+58599,Cedar Valley Solar Plant,UT,309.648,2018
+58600,Buckhorn Solar Plant,UT,309.648,2018
+58601,Milford Flat Solar Plant,UT,326.452,2018
+58602,Laho Solar Plant,UT,333.043,2018
+58603,Greenville Solar Plant,UT,212.588,2018
+58604,Granite Peak Solar Plant,UT,315.094,2018
+58605,Blueberry One,NC,642.32,2018
+58609,Industry Solar Power Generation Station 1 LLC,CA,192.984,2018
+58610,Navajo Solar Power Generation Station 1 LLC,CA,184.025,2018
+58611,Powhatan Solar Power Generation Station 1 LLC,CA,206.676,2018
+58612,Otoe Solar Power Generation Station 1 LL,CA,168.152,2018
+58615,Indianapolis Motor Speedway Solar PV,IN,536.661,2018
+58616,Westlands Solar PV Farm,CA,2041.781,2018
+58618,Butler Plaza,FL,105.838,2018
+58621,Sol Orchard El Centro PV,CA,2239.774,2018
+58623,Holstein Plant,NC,2300.899,2018
+58624,Berkshire 1,MA,107.479,2018
+58625,Santa Rita Jail,CA,148.521,2018
+58626,Western Antelope Blue Sky Ranch A,CA,2469.565,2018
+58627,Western Antelope Dry Ranch,CA,1226.034,2018
+58628,Simon Solar Farm LLC,GA,3185.919,2018
+58631,Queen Anne's County,MD,157.811,2018
+58632,Actus Lend Lease DMAFB,AZ,228.756,2018
+58633,Monterey Regional Water Pollution Contro,CA,64.514,2018
+58634,Lancaster Baptist Church,CA,95.238,2018
+58636,Sacramento Fairbain Water Treatment Plan,CA,57.041,2018
+58639,KRS I Anahola Solar,HI,1682.0,2018
+58640,KRS II Koloa Solar,HI,1765.0,2018
+58642,Tulare 1 and 2,CA,247.192,2018
+58643,Rockford Solar Farm,IL,120.213,2018
+58644,Silver State Solar Power South,NV,33729.282,2018
+58646,Stateline Solar,CA,30981.38,2018
+58647,Port Richmond WWT Solar,NY,85.054,2018
+58649,Montgomery Solar LLC,NC,2583.01,2018
+58650,North Brookfield,MA,203.304,2018
+58651,Kalaeloa Renewable Energy Park,HI,434.834,2018
+58653,Jersey Gardens Phase 1,NJ,85.054,2018
+58654,Jersey Gardens Phase 2,NJ,176.925,2018
+58655,Waihonu North Solar,HI,440.149,2018
+58656,Waihonu South Solar,HI,146.681,2018
+58659,Aloha Solar Energy Fund 1 PK1,HI,493.021,2018
+58660,Utah Red Hills Renewable Energy Park,UT,10866.899,2018
+58665,"Celina Solar Project #1, LLC",OH,221.032,2018
+58667,Biscoe Solar LLC,NC,609.321,2018
+58668,Rockwell Solar LLC,NC,388.883,2018
+58669,Selma Solar LLC,NC,605.265,2018
+58670,Turkey Branch Solar LLC,NC,597.69,2018
+58673,Gates Solar LLC,NC,644.213,2018
+58674,Cirrus Solar LLC,NC,592.553,2018
+58675,Chocowinity Solar LLC,NC,587.954,2018
+58676,Pearl City Peninsula Solar Park,HI,92.456,2018
+58680,Braley Road 2,MA,212.236,2018
+58682,Dartmouth,MA,400.687,2018
+58684,Kapolei Solar Energy Park,HI,96.523,2018
+58689,Blue Sky One,NM,135.447,2018
+58698,Mira Loma,CA,152.234,2018
+58700,Colleton Solar Farm,SC,258.935,2018
+58701,Apple Data Center - PV2,NC,2517.893,2018
+58702,Axio Green LLC,MA,107.526,2018
+58703,Lenape II,IN,211.356,2018
+58708,Phoenix Airport East Economy Lot,AZ,111.11,2018
+58709,Phoenix Airport Rental Car Center,AZ,346.29,2018
+58710,Barilla Solar,TX,3621.21,2018
+58711,Lost Hills/Blackwell,CA,4188.778,2018
+58713,North Star Solar,CA,7222.763,2018
+58716,"OCI Alamo 2, LLC",TX,548.705,2018
+58717,"OCI Alamo 4, LLC",TX,4932.787,2018
+58718,Orion Solar I,CA,1189.691,2018
+58721,Orion Solar II,CA,815.793,2018
+58722,Charlotte Solar,NC,627.783,2018
+58725,Elliana Solar,NC,593.297,2018
+58726,Flash Solar,NC,580.922,2018
+58730,Amethyst Solar,NC,394.832,2018
+58731,Angel Solar,NC,621.969,2018
+58732,Audrey Solar,NC,330.662,2018
+58735,Buddy Solar,NC,398.754,2018
+58739,Milo Solar,NC,356.424,2018
+58740,Minnie Solar,NC,336.949,2018
+58741,Nick Solar,NC,574.228,2018
+58742,Owen Solar,NC,618.991,2018
+58745,Sophie Solar,NC,515.262,2018
+58746,Star Solar,NC,629.067,2018
+58748,North Bay Solar 1,CA,92.964,2018
+58749,Tihonet Solar,MA,80.73,2018
+58750,Lancaster Dry Farm Ranch B,CA,598.35,2018
+58751,Rodeo Solar C2,CA,175.951,2018
+58752,Rodeo Solar D2,CA,177.575,2018
+58753,Summer Solar A2,CA,178.271,2018
+58754,Summer Solar B2,CA,177.853,2018
+58755,Summer Solar C2,CA,179.293,2018
+58756,Summer Solar D2,CA,106.748,2018
+58757,Summer North Solar,CA,753.971,2018
+58761,Expressway Solar A,CA,229.001,2018
+58762,Expressway Solar B,CA,202.266,2018
+58763,Expressway Solar C2,CA,172.329,2018
+58770,Maywood Photovoltaic Project,IN,451.239,2018
+58782,Sonne One,NC,597.084,2018
+58785,Brentwood Solar,NY,49.431,2018
+58786,Deer Park,NY,198.026,2018
+58787,Dennison,NY,125.18,2018
+58788,North County,NY,61.76,2018
+58789,Riverhead,NY,108.643,2018
+58790,Cohalan,NY,286.34,2018
+58791,Kirkwall Holdings,NC,621.765,2018
+58792,Ayrshire,NC,2389.076,2018
+58793,JMB Mcguire-Dix-Lakehurst Solar Project,NJ,771.234,2018
+58794,Storrie Lake Solar Project,NM,176.325,2018
+58795,"Hobart Solar, LLC",IN,61.189,2018
+58796,"Waterloo Solar, LLC",IN,57.014,2018
+58797,"Valparaiso Solar, LLC",IN,57.617,2018
+58798,"AC Criminal Courts Complex SPE2, LLC",NJ,103.368,2018
+58799,Pamlico Partners Solar,NC,624.469,2018
+58801,"Arba Solar, LLC",NC,213.95,2018
+58802,"Franklin Solar, LLC",NC,217.534,2018
+58803,"Kenansville Solar 2, LLC",NC,237.415,2018
+58805,"Samarcand Solar Farm, LLC",NC,573.755,2018
+58806,Albemarle Solar Center LLC,NC,619.195,2018
+58807,Boseman Solar Center LLC,NC,574.43,2018
+58808,Flemming Solar Center LLC,NC,590.255,2018
+58809,Littlefield Solar Center LLC,NC,582.342,2018
+58810,Rams Horn Solar Center LLC,NC,578.69,2018
+58812,Upchurch Solar Center LLC,NC,594.851,2018
+58814,Shasta Solar Farm,CA,322.336,2018
+58822,Millville City Sewer Auth WTP,NJ,104.733,2018
+58824,Sheldon Solar,VT,87.695,2018
+58828,Apple One,NC,632.989,2018
+58829,Sonne Two,NC,660.916,2018
+58831,Redcrest Solar Farm,CA,1787.346,2018
+58832,Cogenra - TEP,AZ,109.176,2018
+58833,Red Horse 2,AZ,8933.942,2018
+58839,Sudbury Landfill,MA,84.129,2018
+58840,"Kenansville Solar Farm, LLC",NC,499.642,2018
+58842,"Gato Montes Solar, LLC",AZ,506.071,2018
+58843,"Bethel Price Solar, LLC",NC,473.947,2018
+58844,"Dogwood Solar, LLC",NC,2372.306,2018
+58845,Washington Airport Solar LLC,NC,614.597,2018
+58846,"Washington Millfield Solar, LLC",NC,621.36,2018
+58847,"Windsor Cooper HIill Solar, LLC",NC,562.261,2018
+58848,Warsaw Farm,NC,7636.103,2018
+58849,Castalia Solar,NC,242.011,2018
+58851,Oakboro Farm,NC,566.114,2018
+58853,McKenzie Farm,NC,547.451,2018
+58854,Nash 58 Farm,NC,583.898,2018
+58855,Nash 64 Farm,NC,495.991,2018
+58856,Pate Farm,NC,580.652,2018
+58859,Erwin Farm,NC,430.874,2018
+58861,Sigmon Catawba Farm,NC,542.648,2018
+58862,Wagstaff Farm 1,NC,593.837,2018
+58863,Waco Farm,NC,588.495,2018
+58864,Sunfish Farm,NC,579.772,2018
+58866,Garrell Solar Farm,NC,462.249,2018
+58867,Angier Farm,NC,504.646,2018
+58868,Bladenboro Farm,NC,563.003,2018
+58871,Berkley East Solar LLC,MA,227.335,2018
+58874,Dement Farm LLC,NC,593.365,2018
+58876,Fusion Solar Center LLC,CT,0.0,2018
+58877,Kinsley Landfill Solar,NJ,769.16,2018
+58879,Duplin Solar LLC,NC,599.787,2018
+58880,North Carolina Solar III LLC,NC,587.617,2018
+58881,County College of Morris,NJ,203.776,2018
+58882,Mercer County Community College,NJ,570.306,2018
+58889,ASTI,CA,65.861,2018
+58890,Beringer,CA,70.117,2018
+58892,Camilla Solar Plant,GA,1924.545,2018
+58893,Camp Solar Plant,GA,287.375,2018
+58896,Patriots Stadium,NJ,69.051,2018
+58899,Prosperity Energy Storage Facility,NM,35.0,2018
+58906,Valley Center 1,CA,260.932,2018
+58907,Valley Center 2,CA,528.267,2018
+58909,Ramona 1,CA,171.914,2018
+58911,Ramona 2,CA,429.688,2018
+58912,Santa Fe Springs Rooftop Solar BLDG M,CA,144.017,2018
+58913,Santa Fe Springs Rooftop Solar BLDG H,CA,122.39,2018
+58915,Copper Mountain Solar 3,NV,37913.0,2018
+58917,Tioga Solar Morris County 1 LLC,NJ,82.565,2018
+58918,2081 Terzian Solar Project,CA,68.042,2018
+58919,2127 Harris Solar Project,CA,123.55,2018
+58920,2097 Helton Solar Project,CA,109.767,2018
+58934,"Integrys MA Solar, LLC - Ashburnham Site",MA,184.711,2018
+58935,Open View Solar Farm,VT,107.257,2018
+58936,Walpole Solar 2,MA,170.246,2018
+58937,Gardner Solar 1,MA,127.819,2018
+58942,Rockville Solar I LLC,IN,137.798,2018
+58943,Halifax,NC,2266.009,2018
+58949,Cloverdale Solar I,CA,121.6,2018
+58951,Delilah Road Landfill,NJ,839.219,2018
+58952,Dessie Solar Center LLC,NC,566.52,2018
+58953,"Rockville Solar II, LLC",IN,123.225,2018
+58954,Intel Folsom Phase 2,CA,77.184,2018
+58955,BearPond Solar Center LLC,NC,600.058,2018
+58956,Shankle Solar Center LLC,NC,575.917,2018
+58957,Graham Solar Center LLC,NC,492.407,2018
+58959,Butler Solar Power Project,MO,278.0,2018
+58961,Oregon University System OIT Klamath Fal,OR,144.819,2018
+58963,Las Virgenes Municipal Water District,CA,77.462,2018
+58964,Technology Drive Solar,VT,99.203,2018
+58972,Fort Huachuca Solar PV Project,AZ,2046.352,2018
+58973,White River Solar 2,CA,2306.192,2018
+58974,Fairview Farms Solar,MA,134.711,2018
+58975,Henrietta Solar Project,CA,11806.093,2018
+58983,RE Camelot LLC,CA,6043.189,2018
+58984,"RE Adams East, LLC",CA,2367.038,2018
+58985,"RE Kansas Solar, LLC",CA,2439.071,2018
+58986,"RE Old River One, LLC",CA,2318.723,2018
+58990,"RE Columbia Two, LLC",CA,1906.627,2018
+58991,"RE Kent South, LLC",CA,2412.989,2018
+59001,Parkland Landfill Solar,NJ,680.669,2018
+59008,Woodmere Solar Farm,CA,1628.336,2018
+59009,Hayworth Solar,CA,2824.852,2018
+59010,Macho Springs,NM,7254.111,2018
+59013,Scituate PV,MA,163.159,2018
+59014,Bolton PV,MA,331.802,2018
+59015,Stow PV,MA,117.672,2018
+59017,Carol Jean Solar,NC,446.629,2018
+59018,East Chicago,IN,132.177,2018
+59019,Griffith,IN,130.331,2018
+59020,Gila Bend,AZ,5470.926,2018
+59026,Back River Waste Water Treatment,MD,90.93,2018
+59028,Agawam Solar,MA,98.74,2018
+59029,Rehoboth Solar,MA,151.653,2018
+59030,Chicopee Solar,MA,221.315,2018
+59031,Route 57 Solar,MA,101.41,2018
+59032,EBZ Solar,MA,170.876,2018
+59033,Whately Solar,MA,102.913,2018
+59038,Battleground,NC,379.685,2018
+59039,Beulaville,NC,228.15,2018
+59042,Ellerbe,NC,216.451,2018
+59043,West Davisville Solar,RI,103.25,2018
+59044,Rio Rico Solar,AZ,639.811,2018
+59046,651 Chase Solar NG,MA,189.08,2018
+59049,Whitcomb Solar Farm,VT,128.692,2018
+59050,Wallace,NC,225.849,2018
+59051,Kenansville,NC,235.115,2018
+59052,Fairmont-FLS 100,NC,439.868,2018
+59057,Skillman,NJ,44.452,2018
+59058,Vacaville,CA,69.617,2018
+59059,Raritan ITS,NJ,88.492,2018
+59060,Waste Water Treatment Plant,MA,26.214,2018
+59075,Brewster Landfill,MA,61.312,2018
+59077,Chatham Landfill,MA,82.672,2018
+59078,Harwich Landfill,MA,260.392,2018
+59079,Katama Farm,MA,59.516,2018
+59080,Nunnepog,MA,68.592,2018
+59081,Barnstable Landfill,MA,229.372,2018
+59082,Dennis Landfill,MA,289.326,2018
+59085,Lepomis PV Energy LLC,MA,347.579,2018
+59086,"Cottonwood Solar, LLC (Goose Lake)",CA,1590.092,2018
+59087,"Cottonwood Solar, LLC (City of Corcoran)",CA,1332.55,2018
+59088,Calipatria Solar Farm,CA,1945.707,2018
+59090,Rockland Solar CSG,MA,136.458,2018
+59094,Division 1,CA,128.283,2018
+59095,Division 2,CA,90.364,2018
+59096,Division 3,CA,95.749,2018
+59097,Berry Plastics Solar,NJ,882.544,2018
+59098,Kettering Solar 1,CA,93.94,2018
+59099,Kettering Solar 2,CA,94.775,2018
+59100,Chauncey Farm LLC,NC,564.557,2018
+59102,Dragstrip Farm,NC,601.68,2018
+59103,Fremont Farm,NC,658.414,2018
+59105,Market Farm,NC,562.801,2018
+59106,Snow Hill Solar 2 LLC,NC,243.364,2018
+59107,Mount Olive Farm,NC,648.811,2018
+59109,Spicewood Solar Farm LLC,NC,569.088,2018
+59110,Springfield Solar 1 LLC,MO,552.0,2018
+59111,West Salisbury Farm LLC,NC,577.0,2018
+59112,West Siler Farm LLC,NC,606.212,2018
+59113,Yanceyville Farm 2 LLC,NC,594.514,2018
+59114,Redmon Solar Farm LLC,NC,269.534,2018
+59115,Anderson Farm LLC,NC,267.233,2018
+59117,DD Fayetteville Solar NC LLC,NC,1563.505,2018
+59119,Warsaw I,NC,228.894,2018
+59120,Warsaw II,NC,234.235,2018
+59121,Acushnet-Braley Road 1,MA,117.041,2018
+59122,Enerparc CA1 LLC,CA,170.055,2018
+59123,Moncure Farm LLC,NC,398.212,2018
+59124,Martin Creek Farm LLC,NC,357.368,2018
+59125,Kinston,NC,247.49,2018
+59126,Daniel Farm LLC,NC,581.869,2018
+59127,Bailey Farm LLC,NC,608.442,2018
+59128,Acushnet- High Hill,MA,190.246,2018
+59129,CSD 2- Freedom High,CA,72.401,2018
+59130,CSD 2 - Heritage High,CA,96.63,2018
+59131,Dartmouth Landfill,MA,78.302,2018
+59132,EAFB - North Base,CA,117.655,2018
+59133,EAFB - South Base,CA,113.848,2018
+59134,Easton Landfill,MA,113.595,2018
+59135,Ludlow Landfill,MA,103.691,2018
+59136,Methuen Landfill,MA,77.186,2018
+59137,Plymouth Site 1,MA,287.918,2018
+59138,SDCCD - Miramar,CA,63.4,2018
+59139,SDCWA - Twin Oaks,CA,32.072,2018
+59140,EDF Lancaster,MA,283.209,2018
+59144,Brighton PV Solar Plant,CO,178.557,2018
+59146,XPF Solar Field,NC,313.824,2018
+59148,Green Farm,NC,490.042,2018
+59149,Simons Farm,NC,639.887,2018
+59150,RE Mustang LLC,CA,12024.138,2018
+59152,Thornton PV1,NC,565.436,2018
+59153,Watson Seed Farm PV1,NC,2350.871,2018
+59154,Bradley PV1,NC,529.801,2018
+59155,Shawboro PV1,NC,2565.833,2018
+59156,Carter PV1,NC,587.347,2018
+59157,Pecan PV1,NC,615.07,2018
+59158,Langley PV1,NC,656.183,2018
+59162,Mariposa Solar Center LLC,NC,626.766,2018
+59163,Highland Solar Center LLC,NC,621.765,2018
+59164,Elm City Solar Facility,NC,5367.324,2018
+59166,Bridgeport Disposal Solar Farm,NJ,102.48,2018
+59167,Lancaster Solar 1,CA,163.697,2018
+59168,Avalon Solar,AZ,4382.304,2018
+59169,Lancaster Solar 2,CA,166.9,2018
+59170,Jakana Solar,NC,605.332,2018
+59171,Windsor Solar,NC,631.297,2018
+59172,Belmont,IN,245.285,2018
+59173,Bethel Solar,NC,510.056,2018
+59174,Lewiston Solar,NC,603.845,2018
+59175,Woodland Solar,NC,592.553,2018
+59176,Williamston Solar,NC,610.068,2018
+59177,Winton Solar,NC,620.682,2018
+59178,Franklin 1,MA,192.771,2018
+59179,Franklin 2,MA,270.15,2018
+59180,Marion Solar LNG,IN,94.357,2018
+59182,Hesperia,CA,148.521,2018
+59183,"CID Solar, LLC",CA,2430.995,2018
+59184,Mulberry Farm LLC,TN,1482.385,2018
+59185,Jacobstown,NJ,454.49,2018
+59186,West Pemberton,NJ,668.696,2018
+59188,Selmer Farm LLC,TN,1491.635,2018
+59189,East Wayne Solar LLC,NC,248.098,2018
+59190,Vickers,NC,249.584,2018
+59191,Soluga Farms 1,NC,596.744,2018
+59192,Soluga Farms 2 LLC,NC,582.408,2018
+59198,Sterling PV 3,CO,230.589,2018
+59199,Mesa PV1,CO,171.345,2018
+59203,Farmersville,CA,370.185,2018
+59204,OCI Alamo 3 LLC,TX,804.136,2018
+59205,OCI Alamo 5 LLC,TX,14980.781,2018
+59206,Alamo 6,TX,20462.0,2018
+59207,OCI Alamo 7 LLC,TX,21638.635,2018
+59213,Clipperton Holdings,NC,639.008,2018
+59217,Tiburon Holdings,NC,620.345,2018
+59219,Porterville 6 and 7,CA,268.96,2018
+59237,Lone Valley Solar Park II LLC,CA,2382.447,2018
+59239,Eagle Springs Solar LLC,CO,80.148,2018
+59241,Brockelman,MA,159.906,2018
+59242,Beverly,MA,158.888,2018
+59248,CCMUA,NJ,111.547,2018
+59249,Rio Bravo Solar 1 LLC,CA,2428.119,2018
+59250,Rio Bravo Solar II LLC,CA,2412.847,2018
+59251,Caprock Solar 1 LLC,NM,4214.0,2018
+59253,Wildwood Solar II,CA,1905.374,2018
+59262,Lancaster Little Rock,CA,603.967,2018
+59265,Merced Solar LLC,CA,126.754,2018
+59267,Mission Solar LLC,CA,126.754,2018
+59268,Hollister Solar LLC,CA,190.294,2018
+59269,Victor Mesa Linda B2,CA,175.951,2018
+59270,Victor Mesa Linda C2,CA,177.436,2018
+59271,Victor Mesa Linda D2,CA,177.389,2018
+59272,Victor Mesa Linda E2,CA,174.837,2018
+59273,SEPV Palmdale East,CA,1254.02,2018
+59274,Sutter Greenworks LLC,NY,522.83,2018
+59275,Sterlington Greenworks LLC,NY,134.426,2018
+59276,Leavenworth Greenworks LLC,NY,1003.519,2018
+59277,Medford WWTP,NJ,110.302,2018
+59278,Reeves South,NJ,96.848,2018
+59283,California PV Energy at ISD WWTP,CA,93.244,2018
+59297,Carrier Clinic,NJ,109.297,2018
+59300,Hanford 1 and 2,CA,257.916,2018
+59308,Beacon Solar Plant Site 5,CA,4747.0,2018
+59309,Beacon Solar Plant Site 2,CA,6533.0,2018
+59315,Hecate Energy Beacon Solar 1,CA,7133.0,2018
+59316,Hecate Energy Beacon Solar 3,CA,7097.0,2018
+59317,Hecate Energy Beacon Solar 4,CA,6226.0,2018
+59318,North Run,NJ,429.655,2018
+59319,Rock Solid,NJ,707.105,2018
+59322,Pumpjack Solar I,CA,2341.233,2018
+59323,Sacramento (SMUD),CA,104.056,2018
+59324,MCCo Solar Generating Facility,OH,36.216,2018
+59327,Marlboro Mushrooms Solar Field,PA,80.39,2018
+59333,Faison Solar,NC,183.385,2018
+59334,"Catalina Solar 2, LLC",CA,2600.4,2018
+59337,Harrell's Hill Solar Center LLC,NC,603.17,2018
+59339,Quinto Solar PV Project,CA,13171.875,2018
+59358,Devens,MA,214.616,2018
+59359,SCE-Snowline-Duncan Road (North),CA,177.296,2018
+59360,SCE-Snowline-Duncan Road (South),CA,119.791,2018
+59361,Browne Solar LLC,MA,73.933,2018
+59362,Indian Hill Solar LLC,MA,74.758,2018
+59363,State Street Solar LLC,MA,74.758,2018
+59364,Plainfield One Solar LLC,NJ,64.903,2018
+59365,24 Applegate Solar LLC,NJ,42.022,2018
+59366,G&S Wantage Solar LLC,NJ,508.605,2018
+59367,Engelhard Solar LLC,NJ,59.39,2018
+59368,Westborough Solar LLC,MA,120.877,2018
+59369,Lakewood Seven Solar LLC,NJ,37.576,2018
+59370,4 Applegate Solar LLC,NJ,105.739,2018
+59371,12 Applegate Solar LLC,NJ,130.812,2018
+59374,Old Mill Solar,OR,578.31,2018
+59375,Rose Hill,NC,234.033,2018
+59376,Dunn,NC,241.065,2018
+59377,Town of Cary,NC,151.063,2018
+59380,"Wildwood Solar I, LLC",CA,2314.593,2018
+59386,"Enterprise Solar, LLC",UT,11689.497,2018
+59387,"Escalante Solar I, LLC",UT,10611.153,2018
+59388,"Escalante Solar II, LLC",UT,10790.281,2018
+59389,"Escalante Solar III, LLC",UT,10714.284,2018
+59390,True North,MA,327.288,2018
+59393,Eubank Landfill Solar Array,NM,130.676,2018
+59394,Grafton Solar,MA,100.342,2018
+59395,City of Tulare Water Facility,CA,0.0,2018
+59396,Shaffer,MA,336.948,2018
+59404,Searchlight Solar,NV,2333.693,2018
+59405,Diamond Valley Solar Project,CA,111.204,2018
+59406,Facile Solar,NC,216.112,2018
+59407,Newman Solar,TX,2004.331,2018
+59408,Shafter Solar LLC,CA,2415.307,2018
+59409,"Madelyn Solar, LLC",CA,134.736,2018
+59410,"Rudy Solar, LLC",CA,195.395,2018
+59411,"Mitchell Solar, LLC",CA,183.004,2018
+59412,Algonquin SKIC20 Solar LLC,CA,2239.219,2018
+59413,Corcoran Solar 2,CA,2333.712,2018
+59414,Atwell Island West Solar,CA,2571.763,2018
+59416,Anaheim Solar Energy Plant,CA,154.647,2018
+59421,SCE-Snowline-White Road (South),CA,184.351,2018
+59422,SCE-Snowline-White Road (North),CA,188.85,2018
+59423,SCE-Snowline-White Rd (Central),CA,191.175,2018
+59424,IND Solar Farm (Phase IIA),IN,534.292,2018
+59426,GKS Solar,NC,577.743,2018
+59427,Two Mile Solar,NC,600.398,2018
+59429,Downs Farm Solar,NC,581.869,2018
+59430,NRG Solar Las Vegas MB-1,NV,440.69,2018
+59431,Sierra Solar Greenworks,CA,2090.328,2018
+59432,Duke Building 87,IN,128.887,2018
+59433,Duke Building 98,IN,87.65,2018
+59434,Duke Building 129,IN,159.32,2018
+59440,"Adelanto Solar II, LLC",CA,875.015,2018
+59441,"Adelanto Solar, LLC",CA,2786.468,2018
+59443,"TA-Acacia, LLC",CA,1804.332,2018
+59444,SR85,AZ,1688.234,2018
+59445,St. Albans SPEED Project,VT,97.108,2018
+59446,Cranbury,NJ,373.821,2018
+59449,Decatur County Solar Project,GA,2861.3,2018
+59450,"Decatur Parkway Solar Project, LLC",GA,12262.312,2018
+59451,CBC Solar Energy Gen Fac Phase 2,NC,278.594,2018
+59454,Valencia Solar,AZ,1417.116,2018
+59455,Tech Park Solar,AZ,761.099,2018
+59459,Hickory Ridge Landfill Solar Project,GA,6.512,2018
+59462,Denver Intl Airport IV Solar,CO,155.627,2018
+59463,Ayers Village Solar,MA,136.508,2018
+59464,Monson Solar,MA,216.313,2018
+59465,Sullivan Solar,MA,113.109,2018
+59466,Winchendon Solar,MA,133.351,2018
+59468,KS Solar Six LLC,MA,138.934,2018
+59469,Alamo Solar,CA,2426.494,2018
+59470,Cornell Snyder Road Solar Array,NY,113.089,2018
+59472,Ft. Churchill PV,NV,1679.409,2018
+59473,Apple Campus 2 PV,CA,171.169,2018
+59474,Apple Data Center PV3,NC,2396.581,2018
+59476,Clarendon Solar Farm,VT,96.482,2018
+59477,Claire Solar Farm,VT,123.141,2018
+59478,IMPA Richmond Solar Park,IN,57.859,2018
+59479,IMPA Frankton Solar Park,IN,26.38,2018
+59480,IMPA Rensselaer Solar Park,IN,38.344,2018
+59481,IMPA Peru Solar Park,IN,166.026,2018
+59482,IMPA Tell City Solar Park,IN,26.38,2018
+59483,IMPA Crawfordsville Solar Park,IN,155.866,2018
+59484,"Hadley Solar NG, LLC",MA,167.916,2018
+59485,"265 Pleasant Solar NG, LLC",MA,63.837,2018
+59486,Lanier Solar,NC,622.507,2018
+59487,Highwater Solar I,NC,653.073,2018
+59488,Bearford Solar II,NC,0.0,2018
+59489,Anthony Wayne Solar #1,OH,70.667,2018
+59495,Antares-GRE 314 East Lyme LLC,CT,36.0,2018
+59497,Andrew Solar,NC,634.814,2018
+59498,Tracy Solar,NC,1250.764,2018
+59499,Candace Solar,NC,612.636,2018
+59500,Sarah Solar,NC,577.339,2018
+59501,Nitro Solar,NC,538.728,2018
+59502,Melinda Solar,NC,557.796,2018
+59503,Jacob Solar,NC,597.556,2018
+59504,Porter Solar,NC,520.537,2018
+59505,Sun Devil Solar,NC,569.494,2018
+59506,Quincy Solar,NC,362.712,2018
+59507,Kenneth Solar,NC,325.928,2018
+59508,Chei Solar,NC,598.977,2018
+59509,Murdock Solar,NC,476.044,2018
+59510,Husky Solar,NC,564.83,2018
+59511,Beetle Solar,NC,458.326,2018
+59512,Happy Solar,NC,494.3,2018
+59513,Meadows PV 1,NC,2318.142,2018
+59514,Flat Meeks PV 1,NC,290.901,2018
+59515,Benthall Bridge PV 1,NC,569.223,2018
+59516,American Legion PV 1,NC,1555.864,2018
+59517,Baker PV 1,NC,528.584,2018
+59519,Old Catawba PV 1,NC,381.307,2018
+59520,Manning PV 1,NC,0.0,2018
+59521,Little River PV 1,NC,572.875,2018
+59522,Giffen Solar Park,CA,1715.405,2018
+59523,Five Points Solar Park,CA,7524.816,2018
+59526,Whitakers,NC,1779.145,2018
+59527,Kelford,NC,2904.812,2018
+59528,NRG Solar Oasis LLC,CA,2651.036,2018
+59530,Pasquotank,NC,2965.196,2018
+59532,Springbok Solar Farm 1,CA,13830.607,2018
+59533,Princeton,NC,604.792,2018
+59534,4Oaks,NC,529.938,2018
+59535,SR Hazlehurst,GA,2622.368,2018
+59536,Coronus Adelanto West 1,CA,56.577,2018
+59537,Coronus Adelanto West 2,CA,144.947,2018
+59539,Park Meridian #1,CA,110.878,2018
+59540,Rancho Cucamonga Dist #1,CA,153.859,2018
+59541,Terra Francesco,CA,112.689,2018
+59542,Innovative Solar 6,NC,382.999,2018
+59543,Acton Solar Landfill,MA,86.701,2018
+59544,Parlin Solar LLC,NJ,72.075,2018
+59545,Springfield Solar LLC,OH,70.024,2018
+59546,Beaver Solar LLC,PA,82.031,2018
+59548,"Creswell Alligood Solar, LLC",NC,2061.933,2018
+59549,"Everetts Wildcat Solar, LLC",NC,720.22,2018
+59550,Putah Creek Solar Farm,CA,218.742,2018
+59551,"FLS Solar 200, LLC",NC,422.15,2018
+59552,"FLS Solar 170, LLC",NC,242.891,2018
+59553,"Innovative Solar 14, LLC",NC,235.248,2018
+59554,"Innovative Solar 15, LLC",NC,223.552,2018
+59555,Vega Solar,CA,2386.809,2018
+59556,Dalton 2,GA,669.54,2018
+59558,Sandoval Solar Energy Center,NM,845.006,2018
+59560,Springer Solar 1,NM,131.662,2018
+59561,Crockett Farm,NC,605.603,2018
+59562,Eastover Farm,NC,605.063,2018
+59563,Foxfire Solar Farm,NC,639.819,2018
+59564,Hutchinson Farm,NC,460.222,2018
+59565,Keen Farm,NC,610.269,2018
+59566,Ashley Solar Farm,NC,470.227,2018
+59567,Bearford Farm Solar Project,NC,615.473,2018
+59570,Mocksville Solar,NC,1739.79,2018
+59573,Tisbury Landfill Solar,MA,54.418,2018
+59575,Manway Solar Farm,NC,536.293,2018
+59576,Millikan Farm,NC,636.437,2018
+59577,Misenheimer Farm,NC,571.387,2018
+59578,Monroe Moore Farm,NC,591.945,2018
+59579,Franklin Solar 2,NC,247.22,2018
+59581,Stout Farm,NC,576.526,2018
+59583,Tart Farm,NC,600.938,2018
+59584,Wellons Farm,NC,693.508,2018
+59586,Woodland Church Farm,NC,593.094,2018
+59587,Yadkin 601 Farm,NC,357.236,2018
+59589,Rutherford Farm,NC,9355.0,2018
+59591,Schell Solar Farm,NC,588.157,2018
+59592,Sedberry Farm,NC,601.276,2018
+59593,"Spring Valley Farm 2, LLC",NC,616.287,2018
+59595,Stikeleather Farm,NC,609.052,2018
+59597,"Colton Solar One, LLC",CA,198.459,2018
+59598,"Colton Solar Two, LLC",CA,82.987,2018
+59599,Tropico Solar PV Plant,CA,1633.489,2018
+59600,Nicolis Solar PV Plant,CA,2315.243,2018
+59601,L&D Landfill Solar,NJ,933.696,2018
+59603,Walters Solar (FLS 260),NC,604.317,2018
+59604,Stagecoach Solar,NC,530.95,2018
+59605,Vicksburg Solar,NC,579.704,2018
+59606,Soul City Solar,NC,358.048,2018
+59607,"Maricopa West Solar PV, LLC",CA,2295.051,2018
+59610,"AP North Lake I, LP",CA,2137.064,2018
+59611,"LKL BLBD, LLC",FL,706.203,2018
+59613,Town of Williamson Landfill PV,NY,34.0,2018
+59618,Meadow Lake Solar Energy Center,NM,1287.974,2018
+59619,Cibola,NM,1020.812,2018
+59620,South Milford Solar Plant,UT,399.599,2018
+59623,Clarkson Solar,NY,135.079,2018
+59624,Twiss Street Solar,MA,111.362,2018
+59625,Chicopee River Solar,MA,146.46,2018
+59626,Chicopee Granby Road Solar,MA,115.876,2018
+59627,Harmony,NJ,240.64,2018
+59628,Hanover,NJ,435.227,2018
+59630,CentraState Medical Center PV Facility,NJ,445.72,2018
+59631,Imclone Solar Electric Facility,NJ,696.494,2018
+59632,Midwest Energy Community Solar Array,KS,117.0,2018
+59633,Kettleman Solar -Centaurus,CA,2502.053,2018
+59634,Sandstone Solar,AZ,7004.1,2018
+59636,Charlton Solar I,MA,134.518,2018
+59638,Coronal Lost Hills,CA,2442.69,2018
+59641,Garysburg Solar,NC,590.796,2018
+59642,Gaston Solar,NC,582.816,2018
+59643,Seaboard Solar LLC,NC,577.812,2018
+59645,Mt Olive Solar 1,NC,567.33,2018
+59646,FLS Solar 230 (Warren),NC,580.652,2018
+59648,Tarboro Solar,NC,650.706,2018
+59651,"Forever 21 Retail, Inc.",CA,72.401,2018
+59652,Nordhoff Place,CA,58.99,2018
+59653,City of Truth or Consequences PV,NM,195.729,2018
+59656,Comanche Solar,CO,15451.741,2018
+59657,"Imperial Valley Solar Co (IVSC) 2, LLC",CA,2253.654,2018
+59663,"Cornwall Solar Center, LLC",NC,595.664,2018
+59665,Innovative Solar 37,NC,9068.0,2018
+59666,Innovative Solar 47,NC,4739.0,2018
+59667,Innovative Solar 48,NC,589.037,2018
+59669,Innovative Solar 54,NC,0.0,2018
+59670,Innovative Solar 23,NC,252.967,2018
+59671,Innovative Solar 46,NC,9621.81,2018
+59675,Innovative Solar 44,NC,562.866,2018
+59676,Innovative Solar 55,NC,284.611,2018
+59677,Innovative Solar 64,NC,587.278,2018
+59678,Innovative Solar 67,NC,0.0,2018
+59682,Main Street Solar Project,VT,79.275,2018
+59683,GM Lordstown Assembly Solar Array,OH,83.16,2018
+59685,Remington Solar Facility,VA,2354.4,2018
+59687,Sun Harvest Solar NDP1,CA,142.485,2018
+59689,Gulf Coast Solar Center I,FL,4733.0,2018
+59690,Gulf Coast Solar Center II,FL,5821.0,2018
+59691,Gulf Coast Solar Center III,FL,7451.0,2018
+59694,"Aspen Solar, LLC",NC,601.141,2018
+59695,"Mt. Home Solar 1, LLC",ID,2454.973,2018
+59702,"Pavant Solar, LLC",UT,6311.112,2018
+59703,"Cottonwood Solar, LLC Cottonwood Carport",CA,64.793,2018
+59705,Steel Sun,NY,263.105,2018
+59706,BRE,NC,573.281,2018
+59708,Franklinton Solar,NC,631.367,2018
+59709,St. Paul Intl Airport Red & Blue Parking,MN,131.0,2018
+59713,Holdrege Solar Center,NE,338.0,2018
+59714,IKEA St. Louis 410,MO,90.0,2018
+59715,DD Hay Road Solar 23 LLC,DE,83.203,2018
+59717,Framingham State University Plant,MA,3.0,2018
+59719,Charlotte Solar LLC VT,VT,108.911,2018
+59722,Seville 1,CA,2432.806,2018
+59723,Seville 2,CA,4143.385,2018
+59729,Macon Solar Power Project,MO,267.0,2018
+59730,SEPV 18,CA,263.53,2018
+59731,Templeton,MA,229.616,2018
+59737,Aspiration G,CA,1028.131,2018
+59738,Citizen B,CA,531.469,2018
+59739,Lancaster WAD B,CA,381.836,2018
+59740,SEPV Mojave West,CA,2656.746,2018
+59741,Barton Solar Farm,VT,93.689,2018
+59742,Sunnyside Ranch Community Solar Array,CO,166.261,2018
+59743,Chimes West Friendship (Nixon Farms),MD,114.178,2018
+59744,Lakeland Electric Co. (FL)-Airport 1,FL,218.103,2018
+59745,Leominster (MA)-South Street-R&D,MA,185.633,2018
+59746,DSH (CA) - Coalinga State Hospital,CA,227.469,2018
+59747,River Mountains Solar,NV,1615.594,2018
+59748,CDCR (CA) - Pleasant Valley State Prison,CA,142.301,2018
+59749,UMES (MD) - Princess Anne,MD,208.44,2018
+59750,Bourne (MA) - Holliston I,MA,151.944,2018
+59751,"Wilzig Associates, LLC",NJ,84.817,2018
+59752,BlueWave Capital - Grafton (SREC II),MA,91.507,2018
+59755,Chester Power Partners,VT,90.969,2018
+59760,"Red Hill Solar Center, LLC",NC,569.765,2018
+59761,"Van Slyke Solar Center, LLC",NC,612.569,2018
+59762,"Broadway Solar Center, LLC",NC,616.287,2018
+59765,Stetson Road Solar - Barre I,MA,139.808,2018
+59766,Barre II Solar Project,MA,107.381,2018
+59767,Chester Solar Farm,MA,304.956,2018
+59768,Concord Solar Farm,MA,96.556,2018
+59769,TIA Solar,FL,209.556,2018
+59770,IMPA Pendleton Solar Park,IN,119.532,2018
+59771,Jefferson Solar Park,WI,49.267,2018
+59775,Adams Farm Solar,MA,184.228,2018
+59777,RGS-Rutland VNM SREC II Project (MA),MA,123.158,2018
+59778,Eden Solar LLC,NC,5754.311,2018
+59779,Davis Monthan AFB (AZ) West Airfield,AZ,144.203,2018
+59780,New Bedford (MA) Plymouth,MA,327.191,2018
+59781,Upper Blackstone (MA) Treasure Valley,MA,318.793,2018
+59786,Fiddler's Canyon #2,UT,382.119,2018
+59787,Fiddler's Canyon #1,UT,388.29,2018
+59788,"Advance Stores Company, Inc",CT,36.55,2018
+59789,Millbrook School,NY,107.519,2018
+59790,Oregon University System Rabbit Field,OR,57.542,2018
+59795,Ahoskie,NC,495.246,2018
+59796,Kelford,NC,516.21,2018
+59798,Colon PV,CA,71.568,2018
+59807,Airport 1 Solar (DIA),CO,130.052,2018
+59811,Rockfish Solar LLC,MD,1253.377,2018
+59814,"Copper Mountain Solar 4, LLC",NV,12517.707,2018
+59818,Concord Farm,NC,322.547,2018
+59819,Mohave Electric at Fort Mohave,AZ,2267.147,2018
+59820,Hunt Farm Solar,MA,178.692,2018
+59821,205 Sturbridge A,MA,238.889,2018
+59822,201 Sturbridge B,MA,134.275,2018
+59823,INDY III,IN,174.939,2018
+59824,Sweetgum Solar,NC,626.227,2018
+59825,South Louisburg Solar,NC,663.757,2018
+59827,Playa Solar,NV,10705.0,2018
+59828,Balsam,NC,610.203,2018
+59831,Royal Solar,NC,602.088,2018
+59832,Kinston Solar,NC,598.095,2018
+59833,Laurinburg Solar,NC,612.229,2018
+59834,Indy Grocers,IN,57.576,2018
+59835,Newton Grove,NC,219.563,2018
+59839,Spring Hill Road,MA,136.217,2018
+59840,Springbok Solar Farm 2,CA,18889.247,2018
+59841,General Motors Corp at White Marsh MD,MD,99.057,2018
+59842,CNE at Cambridge MD,MD,390.503,2018
+59843,Georgia Power at Wadley GA,GA,129.02,2018
+59844,Munich Re Plaza,NJ,136.916,2018
+59848,Pikes Peak Solar Garden 1 LLC,CO,205.428,2018
+59849,Adams Community Solar Garden LLC,CO,131.247,2018
+59850,Adams Community Solar Garden III LLC,CO,45.338,2018
+59851,Great Bay Solar 1,MD,0.0,2018
+59852,North Star Solar Project,MN,8964.0,2018
+59853,Watervliet PV,MI,222.851,2018
+59854,OlivePV,IN,311.0,2018
+59855,Deer Creek PV,IN,56.975,2018
+59856,"SoINCPower6, LLC",NC,725.966,2018
+59857,"SoINCPower5, LLC",NC,670.719,2018
+59858,Johnston Solar,RI,63.28,2018
+59861,Twin Branch PV,IN,156.349,2018
+59862,Fort Benning Solar Facility,GA,4017.0,2018
+59863,Fort Gordon Solar Facility,GA,3957.459,2018
+59864,King's Bay Solar Facility,GA,3574.0,2018
+59865,Fort Stewart Solar Facility,GA,3690.456,2018
+59866,Palmer Solar LLC,MA,140.246,2018
+59867,Lockheed Martin Solar System,FL,0.199,2018
+59868,Kingbird A Solar LLC,CA,2817.01,2018
+59872,UC Davis South Campus,CA,1430.48,2018
+59873,Lowell Solar Landfill,MA,72.332,2018
+59874,Richland Solar Center,GA,2813.485,2018
+59875,Marshall Solar Energy Project,MN,5402.0,2018
+59876,Marine Corps Logistics Base Solar,GA,0.0,2018
+59887,"Beaufort Solar, LLC",NC,1828.373,2018
+59891,Butler Solar Farm 20,GA,2751.39,2018
+59894,Pawpaw Solar Plant,GA,4517.579,2018
+59896,Butler Solar Project 103,GA,15649.0,2018
+59897,Taylor County Solar,GA,20229.594,2018
+59898,"SunEnergy1-Scotland Neck, LLC",NC,371.231,2018
+59899,"Choco Solar, LLC",NC,702.164,2018
+59900,Corcoran Solar 3,CA,2439.302,2018
+59901,Albertson Solar LLC,NC,729.484,2018
+59904,Western Branch High School,VA,48.0,2018
+59905,Merck,VA,10.125,2018
+59908,Mount Olive Solar,NC,250.6,2018
+59911,Philip Morris,VA,69.0,2018
+59912,Freemont Solar Center LLC,NC,609.052,2018
+59914,Crestwood Solar Center LLC,NC,586.873,2018
+59915,Oro Loma,CA,2446.729,2018
+59916,SunE- E Philadelphia Ontario,CA,87.718,2018
+59917,Pollocksville Solar,NC,620.819,2018
+59919,Nellis Solar PV II,NV,2100.0,2018
+59921,Lillington Solar,NC,516.347,2018
+59922,South Campus Solar,DE,120.642,2018
+59927,Hunt Road Solar,MA,358.551,2018
+59928,"Vance Solar Farm, LLC",NC,574.228,2018
+59929,"Cline Solar Farm, LLC",NC,563.815,2018
+59930,"BG Stewart Solar Farm, LLC",NC,610.405,2018
+59932,Fiddler's Canyon 3,UT,367.906,2018
+59934,Soluga Farms IV,NC,0.0,2018
+59936,Meadowbrook Solar Farm,NC,615.271,2018
+59937,"Coats Solar Farm, LLC",NC,652.126,2018
+59939,RE Tranquillity,CA,23290.686,2018
+59940,"Great Valley Solar Portfolio Holdings, LLC",CA,9924.0,2018
+59941,"Iron Springs Solar, LLC",UT,10987.1,2018
+59942,Morgan Lancaster 1,CA,176.97,2018
+59944,"Conetoe II Solar, LLC",NC,10557.28,2018
+59945,"Granite Mountain Solar West, LLC",UT,6410.142,2018
+59946,"Granite Mountain Solar East, LLC",UT,10794.897,2018
+59947,SR Camden,AR,1456.0,2018
+59948,Bakersfield 111,CA,137.985,2018
+59950,Yadkinville Solar,NC,425.396,2018
+59954,Osceola Solar Facility,FL,419.508,2018
+59955,Smithfield,NC,225.648,2018
+59956,ESA Selma,NC,208.27,2018
+59958,Milford 2,UT,373.662,2018
+59961,Western Antelope Blue Sky B,CA,2655.492,2018
+59962,North Lancaster Ranch,CA,1789.575,2018
+59963,Central Antelope Dry Ranch C,CA,1830.928,2018
+59964,Elevation Solar C,CA,5852.0,2018
+59966,Camp Lejeune Solar,NC,1336.776,2018
+59973,Walt Disney World Solar Facility,FL,552.517,2018
+59976,RE Astoria,CA,14966.0,2018
+59977,RE Astoria 2,CA,11427.0,2018
+59978,"Enerparc CA2, LLC",CA,160.03,2018
+59979,"Columbia Solar Energy, LLC",CA,1824.617,2018
+59980,Mashpee Landfill Solar,MA,107.769,2018
+59981,New Castle Solar RES,IN,68.379,2018
+59982,Scotland Solar RES,IN,77.491,2018
+59983,New Haven Solar RES,IN,68.659,2018
+59984,Lanesville Solar RES,IN,75.524,2018
+59985,Ellettsville Solar RES,IN,73.076,2018
+59986,Henryville Solar RES,IN,68.215,2018
+59987,Spring Mill Solar RES,IN,66.289,2018
+59988,Decatur Co. Solar RES (IN),IN,62.193,2018
+59989,Jackson Co. Solar RES,IN,71.468,2018
+59990,Johnson Co. Solar RES,IN,74.641,2018
+59993,Babcock Solar Energy Center,FL,11887.0,2018
+59994,RE Roserock,TX,26479.0,2018
+59999,Ouchchy PV1,NC,347.7,2018
+60000,Turkey Creek PV1,NC,1517.929,2018
+60001,Vaughn Creek PV1,NC,2551.499,2018
+60004,Clarkstown Landfill Solar Facility,NY,136.797,2018
+60005,Daytona International Speedway Solar,FL,106.698,2018
+60006,FIU Solar,FL,82.178,2018
+60007,Morelos del Sol,CA,1798.672,2018
+60008,Hooper Solar,CO,6616.61,2018
+60009,Murphy Flat Solar,ID,2373.58,2018
+60010,Orchard Ranch Solar,ID,2476.502,2018
+60011,American Falls Solar,ID,2210.223,2018
+60012,American Falls Solar II,ID,2268.686,2018
+60014,Manatee Solar Energy Center,FL,11948.0,2018
+60017,Domino Farms Solar,MI,40.0,2018
+60018,Ford World Headquarters,MI,18.0,2018
+60019,Greenwood Solar Farm,MI,93.0,2018
+60022,Oxford,MA,190.199,2018
+60023,SR Jenkins Ft Lupton,CO,1623.196,2018
+60026,Little Rock Pham Solar,CA,395.528,2018
+60027,Adera Solar,CA,1994.3,2018
+60029,CES VMT Solar,MD,97.858,2018
+60030,Pecan Solar,NC,0.0,2018
+60032,SunE Rochester,CA,77.927,2018
+60033,"CA Flats Solar 130, LLC",CA,16764.0,2018
+60035,Tequesquite Landfill Solar PV Project,CA,689.228,2018
+60036,CCBC-Catonsville,MD,175.799,2018
+60038,Owens Corning Headquarters,OH,78.456,2018
+60039,Frontier Solar LLC,CA,2468.728,2018
+60043,"Cuyama Solar, LLC",CA,5800.0,2018
+60044,Buckthorn Solar 1,TX,0.0,2018
+60045,Shoreham Solar Commons,NY,0.0,2018
+60046,Portage Solar,IN,93.835,2018
+60047,Middlebury Solar,IN,91.867,2018
+60048,"TWE Chocowinity Solar, LLC",NC,470.227,2018
+60050,Innovative Solar 10,NC,170.605,2018
+60051,"Innovative Solar 18, LLC",NC,257.902,2018
+60052,"Innovative Solar 26, LLC",NC,246.136,2018
+60053,"Innovative Solar 63, LLC",NC,576.323,2018
+60054,UI RCP Bridgeport Seaside,CT,108.0,2018
+60055,Innovative Solar 16,NC,186.225,2018
+60056,"Syncarpha Palmer, LLC",MA,350.444,2018
+60057,"Steel Bridge Solar, LLC",OR,146.527,2018
+60058,"River Bend Solar, LLC",AL,8610.323,2018
+60060,Lindberg FIeld Solar,CA,150.98,2018
+60061,Citrus Solar Energy Center,FL,11802.0,2018
+60062,Avalon Solar II,AZ,2459.967,2018
+60063,"Live Oak Solar, LLC",GA,7656.0,2018
+60064,"White Pine Solar, LLC",GA,13431.136,2018
+60065,"Federal Road Solar 1, LLC CSG",MA,313.112,2018
+60067,BWC Swan Pond River CSG,MA,131.021,2018
+60068,Grand View Solar Two,ID,6443.0,2018
+60071,Perry Solar Facility,FL,307.97,2018
+60072,Neisler Street Solar,NC,250.667,2018
+60073,Leominster,MA,145.197,2018
+60074,North Adams Landfill,MA,148.109,2018
+60075,Fisher Road Solar,MA,366.901,2018
+60076,Palmer Landfill,MA,283.646,2018
+60077,CED Avenal,CA,1890.243,2018
+60078,CED Ducor 1,CA,2434.059,2018
+60079,CED Ducor 2,CA,2426.262,2018
+60080,CED Ducor 3,CA,1819.695,2018
+60081,CED Ducor 4,CA,2429.37,2018
+60082,"White Oak Solar, LLC",GA,10542.745,2018
+60083,Fresno Solar,CA,288.964,2018
+60085,AVS Lancaster 1,CA,406.201,2018
+60086,US-TOPCO (Soccer Center),CA,505.712,2018
+60089,Elkton Solar,MD,175.865,2018
+60091,"Kingbird B Solar, LLC",CA,2745.299,2018
+60092,"Blythe Solar II, LLC",CA,16016.313,2018
+60093,"Blythe Solar 110, LLC",CA,13870.244,2018
+60096,Town of Chestertown- Chestertown WWTP,MD,111.45,2018
+60097,Onondaga County - Metro Water Board,NY,54.588,2018
+60098,Onondaga County - Oak Orchard WWTP,NY,38.704,2018
+60099,"Hewlett-Packard (HP) - Andover, MA",MA,85.584,2018
+60101,"Shelby Randolph Road Solar 1, LLC",NC,235.248,2018
+60105,"Lafayette Solar I, LLC",NC,225.849,2018
+60106,"Rockingham Solar, LLC",NC,634.543,2018
+60107,"York Road Solar I, LLC",NC,240.049,2018
+60108,"SID Solar I, LLC",NC,571.116,2018
+60110,Town of Needham VNEM CSG,MA,192.091,2018
+60111,Williamsburg Solar LLC VNEM CSG,MA,107.961,2018
+60112,Oregon Convention Center,OR,89.866,2018
+60113,Jackson Board of Education-Liberty HS,NJ,95.366,2018
+60114,Oneida County- DPW,NY,80.668,2018
+60115,Town of Halfmoon,NY,59.746,2018
+60116,"BJ's Wholesale Club, Inc- Uxbridge",MA,52.769,2018
+60117,Western Michigan Solar Gardens,MI,49.0,2018
+60118,Grand Valley Solar Gardens,MI,145.0,2018
+60121,"HCE Johnston I, LLC",NC,246.136,2018
+60123,Castle Gap Solar,TX,0.0,2018
+60124,Goldfinch,FL,337.063,2018
+60127,"Eastern Shore Solar, LLC",VA,10236.51,2018
+60129,"Red Toad 1425 A Powatan Road, LLC",NC,267.909,2018
+60131,Durham Solar,NC,400.376,2018
+60133,"Morgan Farm, LLC",NC,634.341,2018
+60134,"Nashville Farms, LLC",NC,243.904,2018
+60135,"Cedar Solar, LLC",NC,610.88,2018
+60136,"Elm Solar, LLC",NC,626.699,2018
+60142,Lemoore 1,CA,165.784,2018
+60144,"Baltimore Church Solar, LLC",NC,529.464,2018
+60146,"Cohen Farm Solar, LLC",NC,643.671,2018
+60147,"Floyd Solar, LLC",NC,620.345,2018
+60149,"Innovative Solar 43, LLC",NC,5598.0,2018
+60150,Cornell Geneva Solar Farm,NY,182.022,2018
+60151,Building F,CA,110.788,2018
+60153,Building G,CA,103.315,2018
+60154,Buidling L,CA,80.48,2018
+60156,Shelter Solar,NC,0.0,2018
+60157,Heedeh Solar,NC,0.0,2018
+60179,Daystar Solar,NC,624.671,2018
+60180,Kathleen Solar,NC,0.0,2018
+60182,Dulles,CA,148.612,2018
+60183,Freeway Springs,CA,156.92,2018
+60185,Solverde 1,CA,10471.0,2018
+60186,Antelope DSR 1,CA,6417.0,2018
+60187,Antelope DSR 2,CA,675.859,2018
+60188,Conetoe Solar,NC,691.345,2018
+60189,Sugar Run Solar,NC,658.82,2018
+60190,HMW Minster PV I,OH,200.194,2018
+60191,"TWE New Bern Solar Project, LLC",NC,421.744,2018
+60193,Whitethorn Solar LLC,CA,286.69,2018
+60195,South Valley Solar Energy Center,NM,1310.022,2018
+60196,Santa Fe Solar Energy Center,NM,1250.053,2018
+60197,Santolina Solar Energy Center,NM,1378.497,2018
+60198,Rio Communities Solar Energy Center,NM,1219.86,2018
+60199,"County Home Solar Center, LLC",NC,245.392,2018
+60200,"Laurinburg Solar, LLC (Heelstone)",NC,270.346,2018
+60201,CES Cherry Hill Solar,NJ,87.069,2018
+60207,Hemlock Solar,NC,673.967,2018
+60208,"Long Farm 46 Solar, LLC",NC,525.746,2018
+60209,HXNAir Solar One,NC,20.218,2018
+60219,Strata Roof 1,CA,68.459,2018
+60225,CMEEC - Bozrah,CT,124.65,2018
+60226,"Rancho Seco Solar, LLC",CA,1125.039,2018
+60227,BJ's Wholesale Club Inc Dist Center,NJ,120.142,2018
+60228,Conn Mun Electric Energy Coop,CT,47.617,2018
+60229,Orange County Solar Farm (NY),NY,100.938,2018
+60230,Estrella Mountain PV,AZ,0.0,2018
+60231,Genentech-Oceanside,CA,331.803,2018
+60232,Onondaga County- Jamesville,NY,0.0,2018
+60233,RE Garland,CA,24428.536,2018
+60237,Midway Solar Farm II,CA,4304.0,2018
+60238,"McDonald Solar Farm, LLC",IN,363.006,2018
+60239,"Pastime Farm, LLC",IN,365.535,2018
+60240,"Yanceyville Farm 3, LLC",NC,583.288,2018
+60242,"Algonquin SKIC 10 Solar, LLC",CA,1010.216,2018
+60247,Valley View Solar,CO,408.834,2018
+60248,Skylark,CO,476.998,2018
+60251,IMPA Huntingburg Solar Park,IN,108.609,2018
+60252,IMPA Washington Solar Park,IN,203.045,2018
+60253,IMPA Anderson Solar Park,IN,264.316,2018
+60255,Weymouth Solar Plant,CA,264.551,2018
+60257,Stainback Solar Farm,NC,622.982,2018
+60258,Alta Luna,NM,4862.0,2018
+60261,Playa Solar 2,NV,15049.0,2018
+60265,Junction Road,NJ,395.456,2018
+60266,Cedar Branch,NJ,512.042,2018
+60267,Sharon Station,NJ,229.32,2018
+60274,"CED Westfield Solar, LLC",MA,146.798,2018
+60275,Westside Solar Power PV1,CA,223.568,2018
+60277,Castor Solar,CA,122.39,2018
+60278,Southbridge Solar,MA,151.0,2018
+60279,Antelope Big Sky Ranch,CA,2659.067,2018
+60280,Summer Solar LLC,CA,2649.273,2018
+60281,Central Antelope Dry Ranch B LLC,CA,389.725,2018
+60283,SR Mavericks,CO,762.367,2018
+60285,Red Horse III,AZ,4618.792,2018
+60288,Ajax Solar,NC,266.895,2018
+60293,St. Matthews Solar,SC,1476.004,2018
+60300,Montana Solar Facility,TX,640.83,2018
+60301,Holloman Solar Facility,NM,0.0,2018
+60303,Sumrall II Solar Farm,MS,6194.0,2018
+60304,"San Isabel Solar, LLC",CO,4262.0,2018
+60306,Sumrall I Solar Farm,MS,7127.0,2018
+60307,"Mesquite Solar 2, LLC",AZ,17201.0,2018
+60308,"Mesquite Solar 3, LLC",AZ,25678.0,2018
+60310,"Portal Ridge Solar B, LLC",CA,2559.047,2018
+60311,"Portal Ridge Solar C, LLC",CA,1403.469,2018
+60312,"Howell Midland Farm, LLC",NC,600.058,2018
+60313,"Augustus Farm, LLC",NC,669.639,2018
+60315,Midway Solar Farm III,CA,0.0,2018
+60316,Scott Solar Farm,VA,889.185,2018
+60318,Woodland Solar Farm,VA,1805.22,2018
+60319,Whitehouse Solar Farm,VA,1897.55,2018
+60320,Jeffco Community Solar Gardens LLC,CO,133.632,2018
+60327,East Amwell,NJ,156.536,2018
+60330,"Grove Solar Center, LLC",OR,618.486,2018
+60331,"Hyline Solar Center, LLC",OR,940.36,2018
+60332,"Open Range Solar Center, LLC",OR,1044.773,2018
+60333,"Railroad Solar Center, LLC",OR,467.849,2018
+60334,"Thunderegg Solar Center, LLC",OR,1031.242,2018
+60335,"Vale Air Solar Center, LLC",OR,1009.63,2018
+60336,Midway Solar Farm 1,CA,7321.0,2018
+60337,Providence Solar,TN,1799.13,2018
+60341,Wal-Mart Truth or Consequences PV,NM,100.691,2018
+60344,Sudbury Solar,VT,111.485,2018
+60346,Demille Solar Farm,MI,1207.0,2018
+60347,Turrill Solar Farm,MI,805.625,2018
+60348,O'Shea Solar Farm,MI,88.589,2018
+60350,"NRG Solar Las Vegas MB 2, LLC",NV,116.054,2018
+60351,Bison Solar LLC,CO,3338.521,2018
+60352,"Boulder Solar Power, LLC",NV,14653.0,2018
+60353,Cecil County CCVT HS,MD,219.632,2018
+60359,Gastonia Solar Center,NC,0.0,2018
+60361,Wortham Solar Farm,NC,593.905,2018
+60363,"White Farm Solar, LLC",NC,602.02,2018
+60365,Vulcraft Solar,NY,121.684,2018
+60367,"Snow Camp Solar, LLC",NC,732.795,2018
+60369,Battleboro Farm,NC,538.728,2018
+60370,"Flint Hill Solar, LLC",NC,607.292,2018
+60371,Legoland Solar,FL,148.584,2018
+60372,Lamesa Solar,TX,17224.0,2018
+60375,ILR Landfill,NJ,521.052,2018
+60378,NHA at Mansfield NJ,NJ,400.554,2018
+60380,"Shoe Creek Solar, LLC",NC,8076.309,2018
+60381,Sulphur Springs,AZ,3095.287,2018
+60383,Monroe Solar Facility,NC,7077.0,2018
+60384,Hertford Solar Farm,NC,578.016,2018
+60386,RE Garland A,CA,3440.188,2018
+60389,RE Barren Ridge 1,CA,8217.847,2018
+60391,SJA Solar LLC-Solterra Monastery CSG,MA,1070.506,2018
+60395,MC1 Solar,NC,609.796,2018
+60396,"St. Pauls Solar 1, LLC",NC,630.151,2018
+60397,"Kennedy Solar, LLC",NC,617.504,2018
+60398,Innovative Solar 65,NC,610.54,2018
+60399,"Lincoln Solar, LLC (NC)",NC,633.936,2018
+60400,"Exum Farm Solar, LLC",NC,618.587,2018
+60401,"Bizzell Church Solar 1, LLC",NC,637.184,2018
+60402,"CB Bladen Solar, LLC",NC,633.193,2018
+60403,"Currin Solar, LLC",NC,579.637,2018
+60405,"Chaves Solar, LLC",NM,9724.387,2018
+60406,"Roswell Solar, LLC",NM,9774.447,2018
+60408,"Nash 97 Solar, LLC",NC,632.785,2018
+60409,"South Winston Farm, LLC",NC,604.454,2018
+60410,"Sullivan Solar, LLC",IN,271.502,2018
+60411,"Coventry Photovoltaic, LLC",VT,84.127,2018
+60412,Munro Valley Solar,CA,491.786,2018
+60413,Bonnybrooke PV,AZ,7890.978,2018
+60415,"Hardison Farm Solar, LLC",NC,624.402,2018
+60416,"Maxton Solar, LLC",NC,635.424,2018
+60417,Modlin Solar Farm,NC,628.254,2018
+60422,Morgan's Corner,NC,1884.023,2018
+60423,Fairhaven C,MA,107.381,2018
+60424,West Bridgewater AB CSG,MA,118.45,2018
+60425,Skidmore College,NY,139.287,2018
+60426,RCWD PV Project,CA,494.155,2018
+60427,CoServ Community Solar Station,TX,261.981,2018
+60428,CA Dept of Public Health at Richmond,CA,196.324,2018
+60431,Tompkins Cortland Community College,NY,167.027,2018
+60432,Three Peaks Power,UT,11592.0,2018
+60435,Crane Solar Facility,IN,1127.448,2018
+60436,East Pecos Solar,TX,18905.0,2018
+60437,Bernards Solar,NJ,251.546,2018
+60438,Whitakers Farm (Fisher Rd),NC,405.923,2018
+60442,Carver MA 1 Community Solar,MA,134.372,2018
+60443,Wareham MA 1 Community Solar,MA,135.536,2018
+60445,ID Solar,ID,5044.821,2018
+60446,E&B Resources,CA,106.378,2018
+60447,Presbyterian Senior Living Service,MD,89.333,2018
+60448,Valdosta,GA,117.47,2018
+60449,Pavant Solar II LLC,UT,6306.391,2018
+60450,Corcoran,CA,87.58,2018
+60451,Brookside,RI,59.421,2018
+60452,Calverton,NY,289.478,2018
+60453,"Cummins, Inc",NY,98.625,2018
+60454,Houghton,NY,161.87,2018
+60455,Oneida - South,NY,160.982,2018
+60456,Oneida - West,NY,161.038,2018
+60458,Hardwick-Athol & Eagle Hill,MA,199.809,2018
+60461,The Clorox Company,MD,168.471,2018
+60462,Onondaga County- Clearwater,NY,163.884,2018
+60463,Greene County Meter #1,NY,0.0,2018
+60465,Chesapeake College,MD,152.018,2018
+60467,Red Rock,AZ,7786.0,2018
+60469,Solar Glynn,GA,2192.319,2018
+60472,CPS 1 Community Solar,TX,138.339,2018
+60473,Westport MA 1 Community Solar,MA,95.584,2018
+60474,"Bayshore Solar B, LLC",CA,2579.33,2018
+60475,"Bayshore Solar C, LLC",CA,2510.22,2018
+60476,Westport MA 2 Community Solar,MA,83.593,2018
+60477,Bethlehem - East,NY,119.49,2018
+60478,Bethlehem - West,NY,119.49,2018
+60480,"Germantown Solar, LLC",NC,183.521,2018
+60481,"Bayshore Solar A, LLC",CA,2562.853,2018
+60484,"Williamston West Farm, LLC",NC,583.963,2018
+60485,"Longboat Solar, LLC",CA,2801.506,2018
+60487,"River Road Solar, LLC",NC,529.666,2018
+60489,Hamilton Solar-Crosswicks,NJ,572.675,2018
+60490,Redwood 4 Solar Farm,CA,4732.452,2018
+60492,Rail Trail,MA,137.576,2018
+60493,Rising Paper,MA,159.129,2018
+60494,Hampden,MA,236.411,2018
+60495,Little Bay,RI,60.631,2018
+60496,MEBA,MD,169.137,2018
+60497,SR Skylark B,CO,235.931,2018
+60498,Shirley Water,MA,64.516,2018
+60499,Jefferson Avenue,NJ,117.594,2018
+60500,Westside Avenue,NJ,71.009,2018
+60501,Hartz Way,NJ,74.502,2018
+60507,Broome County,NY,0.0,2018
+60509,Valley Center,CA,277.315,2018
+60511,Clear Spring Ranch PV Project,CO,1412.993,2018
+60514,Seminole,GA,184.608,2018
+60516,Granger,CA,359.605,2018
+60518,Stafford Hill Solar,VT,96.704,2018
+60519,Albany Solar,MN,926.746,2018
+60520,Annandale Solar,MN,566.987,2018
+60521,Atwater Solar,MN,374.712,2018
+60522,Chisago Solar,MN,547.065,2018
+60523,Dodge Center Solar,MN,603.069,2018
+60524,Eastwood Solar,MN,504.567,2018
+60525,Hastings Solar,MN,415.955,2018
+60526,Lake Emily Solar,MN,410.841,2018
+60527,Lake Pulaski Solar,MN,639.054,2018
+60528,Lawrence Creek Solar,MN,324.448,2018
+60529,Montrose Solar,MN,311.375,2018
+60530,Paynesville Solar,MN,890.421,2018
+60531,Pine Island Solar,MN,445.38,2018
+60532,Waseca Solar,MN,959.064,2018
+60533,West Faribault Solar,MN,458.984,2018
+60534,West Waconia Solar,MN,719.612,2018
+60535,"Saluda Solar, LLC",SC,878.796,2018
+60537,Limerick Road Solar Farm,VT,121.12,2018
+60538,"Langdon Solar Farm, LLC",NC,605.265,2018
+60539,Innovative Solar 42,NC,8979.0,2018
+60540,Innovative Solar 31,NC,4295.0,2018
+60542,158th Fighter Wing Solar Farm,VT,51.809,2018
+60544,Tri-County Solar Facility,GA,130.843,2018
+60546,KIUC Kapaia PV and BA Storage Project,HI,1198.495,2018
+60547,GMP Solar - Richmond,VT,100.711,2018
+60548,"NorWest Energy 2, LLC",OR,1000.21,2018
+60549,"ZV Solar 3, LLC",NC,635.354,2018
+60552,Hattiesburg Solar Farm,MS,6137.0,2018
+60553,Southerland Farm Solar,NC,510.597,2018
+60554,Hazlehurst II,GA,7913.0,2018
+60555,Selmer I,TN,1717.864,2018
+60556,Selmer II,TN,903.695,2018
+60558,Solar Blythe 2,CA,2325.545,2018
+60560,Millington Solar Farm,TN,0.0,2018
+60562,GMP Solar - Panton,VT,321.22,2018
+60573,HQC Rock River Solar Power Gen Station,WI,127.556,2018
+60575,Wadesboro Farm 2,NC,638.265,2018
+60576,Wadesboro Farm 3,NC,637.993,2018
+60577,Hector Farm,NC,626.024,2018
+60578,Kojak Farm,NC,596.744,2018
+60579,Meriwether Farm,NC,622.236,2018
+60580,Soluga Farms III,NC,637.317,2018
+60581,Upton County Solar,TX,28316.0,2018
+60582,CoTAL Solar Farm,FL,2487.419,2018
+60583,LaFayette Solar Farm,AL,8465.0,2018
+60584,Oceana Solar,VA,1826.936,2018
+60585,Mount Vernon Solar,GA,130.983,2018
+60586,Pleasant Valley Solar,GA,333.511,2018
+60590,"Golden Fields Solar I, LLC",CA,7642.0,2018
+60591,"Solar Star California, XLI, LLC",CA,7591.0,2018
+60597,Wayne Solar III LLC,NC,543.325,2018
+60598,Wayne Solar II LLC,NC,586.466,2018
+60599,Duplin Solar I LLC (160 Houston Lane),NC,544.747,2018
+60600,Old Pageland Monroe Road Solar Farm,NC,632.043,2018
+60601,Bay Branch Solar,NC,0.0,2018
+60602,Wayne Solar I LLC,NC,576.46,2018
+60603,Jacobson 5 MW Solar,AZ,442.955,2018
+60604,Wye Mills VNEM CSG,MD,1189.893,2018
+60605,CMEEC - Rogers Rd Solar,CT,61.11,2018
+60607,CMEEC - Polaris Park Solar,CT,79.458,2018
+60608,CMEEC - Navy NE Trident,CT,45.742,2018
+60609,CMEEC - Norwich Stott St Solar,CT,161.234,2018
+60611,Summit Farms Solar,NC,7006.0,2018
+60612,Morin Solar 2013 LLC,MA,298.791,2018
+60613,Brookfield Solar 2013 LLC,MA,139.421,2018
+60614,WYM 1250 Palmer LLC,MA,69.322,2018
+60615,Southern Sky Renew Energy Berkley LLC,MA,195.15,2018
+60616,BC Solar,OR,855.713,2018
+60621,Worcester Landfill,MA,394.132,2018
+60622,DG AMP Solar Bowling Green,OH,1683.421,2018
+60623,Brantley Solar,NC,0.0,2018
+60624,Fox Creek Solar,NC,0.0,2018
+60625,NRG Renew Canal 1 CSG LLC,MA,85.973,2018
+60629,"Perkins Solar, LLC",NC,246.206,2018
+60631,Empire Solar,MN,388.604,2018
+60632,Blue Lake Solar,MN,219.048,2018
+60633,"Gainey Solar, LLC",NC,268.451,2018
+60634,"Auten Road Farm, LLC",NC,511.613,2018
+60635,"Creech Solar 2, LLC",NC,621.765,2018
+60636,"Bunn Level Farm, LLC",NC,642.592,2018
+60637,Cork Oak Solar,NC,2284.062,2018
+60638,Sunflower Solar,NC,1863.196,2018
+60640,"NRG Solar Mule, LLC",ME,230.68,2018
+60644,"West Brookfield Solar, LLC",MA,90.536,2018
+60651,"North Nash Farm, LLC",NC,640.9,2018
+60652,Dickinson Solar Array,MN,130.485,2018
+60653,Belchertown,MA,67.284,2018
+60658,Moffett Solar Project,SC,9874.0,2018
+60659,Ridgeland Solar Project,SC,1341.708,2018
+60662,Archdiocese of Baltimore J,MD,226.692,2018
+60663,Archdiocese of Baltimore L,MD,229.359,2018
+60664,Baltimore City B,MD,203.645,2018
+60665,Baltimore City D,MD,201.446,2018
+60666,Baltimore City F,MD,203.311,2018
+60667,Baltimore City G,MD,204.043,2018
+60668,City of Havre De Grace C,MD,219.1,2018
+60669,Sod Run WTP A,MD,227.494,2018
+60673,"Nixa Solar, LLC",MO,934.003,2018
+60677,Tannery Road Landfill,NY,135.967,2018
+60678,San Joaquin Solar,CA,0.0,2018
+60679,Fort Rucker Solar Array,AL,778.103,2018
+60680,ANAD Solar Array,AL,998.689,2018
+60681,"Annapolis Solar Park, LLC",MD,0.0,2018
+60682,Pearl Solar,TX,7922.0,2018
+60684,Amphitheater High School Solar,AZ,128.167,2018
+60685,Canyon Del Oro High School Solar,AZ,165.981,2018
+60686,Pierre Solar,SD,80.652,2018
+60694,WakeSun LLC,MN,236.413,2018
+60695,BentonSun LLC,MN,400.855,2018
+60702,Rincon Solar I,GA,2231.032,2018
+60704,Trenton Solar Farm (MO),MO,275.12,2018
+60705,Rolla Solar Farm (MO),MO,263.007,2018
+60706,Waynesville Solar Farm (MO),MO,272.013,2018
+60707,Marshall Solar Farm (MO),MO,264.56,2018
+60708,Havre de Grace II - E at Perryman,MD,131.232,2018
+60709,IFF Hazlet,NJ,270.338,2018
+60710,Stone Hill Solar CSG,MA,146.604,2018
+60711,Chisago Community Solar,MN,297.433,2018
+60712,Ursa Community Solar,MN,417.884,2018
+60713,Sunrise Community Solar,MN,411.419,2018
+60714,Rosemount Community Solar,MN,422.949,2018
+60715,Paynesville Community Solar,MN,418.944,2018
+60716,Orion Community Solar,MN,223.194,2018
+60717,Northfield Community Solar,MN,401.002,2018
+60720,Weld 1 Community Solar Array,CO,113.712,2018
+60722,Logan 1 Community Solar Array,CO,144.061,2018
+60723,Conejos 1 Community Solar Array,CO,187.79,2018
+60724,Arapahoe 3 Community Solar Array,CO,143.54,2018
+60725,Xcel Adams 2 Community Solar Array,CO,142.97,2018
+60726,Xcel Adams 1 Community Solar Array,CO,186.962,2018
+60727,East Orange Solar,NJ,354.856,2018
+60728,Howell Solar,NJ,655.063,2018
+60729,Raritan Solar,NJ,511.688,2018
+60730,Bridgewater Solar CSG,MA,170.294,2018
+60731,Holliston Solar CSG,MA,74.03,2018
+60732,Frankford Solar,NJ,614.226,2018
+60733,Brickyard Solar,NJ,138.872,2018
+60734,Bordentown Solar,NJ,614.347,2018
+60735,Longview Solar,MD,1520.17,2018
+60736,Wilmington Solar,MA,135.293,2018
+60737,Church Hill,MD,642.441,2018
+60738,Fall River Solar CSG,MA,124.421,2018
+60739,DSM Solar,NJ,350.469,2018
+60740,Pittsgrove Solar,NJ,169.692,2018
+60741,Old Midville Solar,GA,2960.358,2018
+60744,SEPV Imperial Dixieland West,CA,418.92,2018
+60745,SEPV Imperial Dixieland East,CA,263.299,2018
+60746,Silvi Gibraltar Rock,NJ,223.036,2018
+60747,Seabrook Village,NJ,269.269,2018
+60748,Simcoe Solar,ID,2552.447,2018
+60752,Gloucester Community College Solar,NJ,219.303,2018
+60753,Shirley Landfill,MA,67.914,2018
+60754,DDR Shoppers World,MA,82.865,2018
+60755,Spartan,NJ,816.221,2018
+60756,Meadow Solar,MA,200.926,2018
+60757,Cedarville CSG,MA,188.548,2018
+60759,Freeze Solar,NJ,122.452,2018
+60761,"Roper Farm, LLC",NC,641.036,2018
+60762,Pfizer Peapack Solar,NJ,563.965,2018
+60763,Holland Solar,NJ,228.311,2018
+60764,Victory Solar LLC,CO,1539.571,2018
+60765,L'Oreal Franklin,NJ,104.553,2018
+60766,L'Oreal Monmouth,NJ,150.608,2018
+60769,Lower Cape May HS,NJ,133.715,2018
+60771,Timber Creek HS,NJ,90.388,2018
+60772,Adams Ave MS and HS,NJ,283.85,2018
+60774,Phantom Solar,TX,1811.863,2018
+60775,Deerfield CSG Solar,MA,229.956,2018
+60776,Community Foodbank of NJ,NJ,40.483,2018
+60778,"Hew Fulton Farm, LLC",NC,622.644,2018
+60779,"McGoogan Farm, LLC",NC,636.776,2018
+60781,Royal Wine Corp Solar Power Plant,NJ,66.977,2018
+60782,"Barnhill Road Solar, LLC",NC,385.703,2018
+60783,"Leggett Solar, LLC",NC,670.654,2018
+60784,Jersey Holdings,NC,643.2,2018
+60787,"Williamston Speight Solar, LLC",NC,1737.693,2018
+60788,Suwannee Solar Facility,FL,978.652,2018
+60789,Bluebell Solar,TX,0.0,2018
+60790,"PVN Milliken, LLC",CA,210.852,2018
+60791,SunAnza,CA,232.992,2018
+60795,Eichtens Community Solar,MN,270.759,2018
+60796,Red Wing Community Solar,MN,354.162,2018
+60798,South Atlantic Services Solar Farm I,NC,193.327,2018
+60799,"Iron Horse Solar 4, LLC",MA,340.492,2018
+60800,Catawba Solar LLC,NC,209.15,2018
+60801,BHE Pueblo 2 Community Solar Array,CO,0.0,2018
+60802,ACCC Mays Landing,NJ,113.207,2018
+60803,Deutsche Bank- Piscataway Solar,NJ,67.331,2018
+60804,"Gemini Technologies Services, Inc. Solar",NJ,89.737,2018
+60805,Beaver Run,NJ,628.096,2018
+60806,North Bergen Solar,NJ,143.139,2018
+60808,US Foods Solar,NJ,479.326,2018
+60809,"Summit Water Nexus Mt. Holly, LLC Solar",NJ,79.662,2018
+60810,Sabert Solar,NJ,99.695,2018
+60815,Hampshire College,MA,75.876,2018
+60816,Town of Lexington Solar,MA,118.887,2018
+60817,Sullivan County - Adult Care Solar,NY,62.176,2018
+60818,Oswego County - Fulton Solar,NY,0.0,2018
+60819,Jefferson-Lewis BOCES Solar,NY,30.701,2018
+60820,Montgomery County Correctional Facility,MD,93.729,2018
+60821,Weber State University - Davis Campus PV,UT,123.464,2018
+60822,Intel - Ocotillo Campus Solar,AZ,268.503,2018
+60823,South Sioux City Solar,NE,126.913,2018
+60824,Valley Sanitary District WTP Solar,CA,87.208,2018
+60825,Colgreen North Shore Solar Farm,CA,0.0,2018
+60830,Webster Holdco Solar CSG,MN,359.227,2018
+60832,Farmington Holdco Solar,MN,358.454,2018
+60833,Dodge Holdco Solar CSG,MN,300.57,2018
+60834,Hwy 14 Holdco Solar CSG,MN,383.153,2018
+60835,Pine Island Solar CSG,MN,287.498,2018
+60836,Big Lake Holdco Solar CSG,MN,265.664,2018
+60837,Forest Lake Solar CSG,MN,320.154,2018
+60838,Wabasha Holdco Solar CSG,MN,230.337,2018
+60839,"Goya Foods, Inc- Jersey City Solar",NJ,230.683,2018
+60840,"Goya Foods, Inc- Secaucus Solar",NJ,144.087,2018
+60841,Prudential 55 Livingston Roseland Solar,NJ,116.706,2018
+60842,Prudential 80 Livingston Roseland Solar,NJ,163.825,2018
+60843,River Terminal Development Solar,NJ,195.06,2018
+60844,Genentech Vacaville Meter #1,CA,607.448,2018
+60846,US GSA - Sacramento,CA,0.0,2018
+60847,Garrett County - DPU Treatment Plant,MD,40.304,2018
+60848,Temple Solar Arrays,PA,162.225,2018
+60849,Emmitsburg Solar Arrays,MD,159.812,2018
+60851,Curtis Hill Solar CSG,MA,156.022,2018
+60852,Depot Hill Solar CSG,MA,162.43,2018
+60853,SR Houston,MS,263.284,2018
+60854,Bird Machine Solar Farm,MA,264.374,2018
+60855,Iron Horse Solar I CSG,MA,199.713,2018
+60857,NES Rutgers Solar,NJ,71.777,2018
+60858,126 Grove Solar LLC,MA,106.556,2018
+60860,VEC Alburgh Array,VT,53.206,2018
+60861,Dept of General Services -FTB,CA,246.961,2018
+60863,Cooperative Solar One,KY,802.011,2018
+60864,"Kokomo Solar 1, LLC",IN,331.769,2018
+60866,"Bashaw Solar CSG 1, LLC",MA,146.217,2018
+60867,Kearsarge Southwick LLC,MA,271.218,2018
+60869,"Solar Star California, XLIV, LLC",CA,1161.566,2018
+60874,GMP Solar - Hartford,VT,268.712,2018
+60875,GMP Solar - Williston,VT,253.822,2018
+60876,Eastern Iowa Solar,IA,144.424,2018
+60877,GMP Solar - Williamstown,VT,255.366,2018
+60878,Sutton Solar CSG,MA,146.12,2018
+60879,Nexamp Peak CSG,MA,93.303,2018
+60880,Stafford MS Ground Mount Community Solar,CT,97.696,2018
+60881,Bernhardt Furniture Solar Farm,NC,43.819,2018
+60882,Carl Friedrich Gauss Solar,NC,0.0,2018
+60885,"Boulder Solar II, LLC",NV,7079.0,2018
+60886,Pavant Solar III,UT,2620.353,2018
+60887,Sauk DPC Solar,WI,61.11,2018
+60888,Lafayette DPC Solar,WI,55.208,2018
+60889,Conrath DPC Solar,WI,59.383,2018
+60890,Warren DPC Solar,WI,146.189,2018
+60891,Liberty Pole DPC Solar,WI,83.152,2018
+60892,Downsville DPC Solar,WI,72.873,2018
+60893,Mt. Hope DPC Solar,WI,80.342,2018
+60894,Medford DPC Solar,WI,93.794,2018
+60895,Whistling Winds DPC Solar,WI,114.713,2018
+60904,Time Warner Cable - Knowles,NY,0.0,2018
+60906,Mt. Tom Solar Project,MA,280.589,2018
+60908,Northampton Landfill Solar PV,MA,167.674,2018
+60909,Hartford Landfill Solar EGF,CT,53.941,2018
+60912,Cold River Road Solar,VT,118.766,2018
+60913,Ohio Northern University Solar Site,OH,169.999,2018
+60914,Westmont 300B,CA,192.937,2018
+60915,Correctional Solar LLC,VA,2216.041,2018
+60916,Sappony Solar LLC,VA,2602.48,2018
+60917,Buckingham Solar LLC,VA,2032.514,2018
+60919,Shakopee Met Council WTP,MN,90.783,2018
+60920,Viper Solar,NC,257.7,2018
+60921,Scarlet Solar,NC,268.315,2018
+60922,Ruskin Solar,NC,265.882,2018
+60923,Clyde Solar Array,OH,203.166,2018
+60924,Ozarks Natural Energy Community Solar,AR,113.778,2018
+60929,"Red Oak Solar Farm, LLC",NC,652.532,2018
+60930,Dublin Solar I,GA,445.659,2018
+60935,GRE Marshan Solar,MN,68.787,2018
+60936,New Auburn DPC Solar,WI,183.25,2018
+60937,Antlia Community Solar,MN,174.427,2018
+60938,Aries Community Solar,MN,273.218,2018
+60939,Centaurus Community Solar,MN,132.461,2018
+60940,Gemini Community Solar,MN,256.385,2018
+60941,Mapleton Community Solar,MN,261.933,2018
+60942,Morgan Community Solar,MN,261.595,2018
+60943,Spica Community Solar,MN,169.894,2018
+60944,Vega Community Solar,MN,440.315,2018
+60945,"Spartan PV 1, LLC",MI,414.881,2018
+60947,Jacumba Solar Farm,CA,2331.997,2018
+60951,West Dubuque Solar,IA,137.527,2018
+60953,Owens Valley Solar Project 11,CA,138.494,2018
+60954,VEC Magee Hill Solar,VT,59.677,2018
+60955,Strawberry Point DPC Solar,IA,97.875,2018
+60956,Westar Cities Solar,KS,103.325,2018
+60957,Sand Lake DPC Solar,WI,86.165,2018
+60958,Nesvold Watertown Solar,MN,363.711,2018
+60961,Violet Solar,NC,0.0,2018
+60962,Red Maple Solar,MN,0.0,2018
+60964,Apache Solar 1,AZ,2838.045,2018
+60965,"Cotten Farm, LLC",NC,645.565,2018
+60966,Lind Solar CSG,MN,361.735,2018
+60967,Onyx - Lamphear Road CSG,NY,163.055,2018
+60968,Scott-II Solar LLC,VA,2489.695,2018
+60971,Michael Solar,MN,339.256,2018
+60975,Whitney Point Solar,CA,2449.561,2018
+60976,"OSLH, LLC",OR,962.296,2018
+60978,CSUF State College,CA,73.146,2018
+60979,CSUF Nutwood Solar,CA,148.149,2018
+60980,ZV Solar 1,NC,654.424,2018
+60981,NextEra Westside PV,CA,2494.997,2018
+60982,Atkinson Farm Solar,NC,558.336,2018
+60984,Lindberg Field Solar 2,CA,67.854,2018
+60985,Elizabethtown Solar,PA,166.373,2018
+60986,AIS Solar Project,MA,172.479,2018
+60989,SolaireHolman Solar Project,TX,7471.0,2018
+60990,"Florence Solar W3-080, LLC",NJ,668.638,2018
+60992,Northern Cardinal Solar,NC,0.0,2018
+60993,"Darlington Solar, LLC",SC,1316.461,2018
+60994,French's Landfill PV,NJ,419.935,2018
+60995,Ramona Solar Energy,CA,360.81,2018
+60996,Iron Horse Battery Storage,AZ,179.286,2018
+61003,Musgrave East Solar Farm,NY,183.8,2018
+61006,SCDA Solar 1,CA,108.559,2018
+61007,Redbrook Community Solar 1,MA,314.279,2018
+61008,Brook Street Solar 1 CSG,MA,283.209,2018
+61009,Spring Street Solar 1 CSG,MA,149.566,2018
+61010,Bullock Road Solar 1,MA,0.0,2018
+61013,Marin Clean Energy Solar One,CA,939.203,2018
+61015,Musgrave West Solar Farm,NY,185.458,2018
+61016,Stafford St Solar 1 CSG,MA,164.809,2018
+61017,Stafford St 2 Community Solar,MA,0.0,2018
+61018,Stafford St Solar 3 CSG,MA,50.73,2018
+61019,"Siler 421 Farm, LLC",NC,655.846,2018
+61020,Indian River Solar Center,FL,11322.0,2018
+61021,Horizon Solar Energy Center,FL,10683.0,2018
+61022,Coral Farms Solar Energy Center,FL,11095.0,2018
+61023,Hollyfield,VA,0.0,2018
+61024,Hammock Solar,FL,9398.0,2018
+61029,Blue Cypress Solar Energy Center,FL,7510.0,2018
+61030,Harford Solar Farm,NY,166.435,2018
+61031,Floyd Road Solar Farm,NC,621.969,2018
+61042,Canandaigua Westbrook Solar Array,NY,104.97,2018
+61043,Canandaigua Solar Array,NY,155.586,2018
+61048,Solar Star Oregon II,OR,3598.0,2018
+61050,Wildflower Solar Energy Center,FL,11698.0,2018
+61051,Barefoot Bay Solar Energy Center,FL,10757.0,2018
+61052,Loggerhead Solar Energy Center,FL,8816.0,2018
+61053,Greenfield Solar Park,IN,188.469,2018
+61054,IMPA Anderson Solar Park 2,IN,545.655,2018
+61055,DG AMP Solar Front Royal,VA,304.102,2018
+61058,Kramer Solar CSG,MN,259.471,2018
+61059,Novel OYA of Osakis,MN,0.0,2018
+61060,Novel - OYA of Mapleton,MN,0.0,2018
+61068,AES LAWAI SOLAR,HI,0.0,2018
+61069,"BWC Wading River One, Two, Three CSG",MA,222.092,2018
+61072,Lemond Solar,MN,407.272,2018
+61073,Pemberton Road I,NJ,740.59,2018
+61074,Pemberton Road II,NJ,740.295,2018
+61084,Luning Energy,NV,6237.0,2018
+61085,Stone Solar,NC,647.663,2018
+61086,Tripple State Farm,NC,639.615,2018
+61087,Wadesboro Farm 1,NC,612.771,2018
+61088,Delco Farm,NC,560.298,2018
+61089,Fisher Solar Farm - NC,NC,602.289,2018
+61090,Kinston Davis Farm,NC,593.973,2018
+61091,Laurinburg Farm,NC,630.692,2018
+61092,Independence Solar Farm,MO,316.988,2018
+61093,Mills Anson Farm,NC,586.739,2018
+61094,Old Wire Farm,NC,660.442,2018
+61095,Railroad Farm 2,NC,636.911,2018
+61096,Sampson Solar,NC,249.245,2018
+61097,Syncarpha Freetown,MA,306.899,2018
+61099,Kihei Solar Farm,HI,0.0,2018
+61101,Ku'ia Solar,HI,0.0,2018
+61104,Pima Community College - East Campus,AZ,0.0,2018
+61115,Manteca Land PV,CA,87.953,2018
+61116,Delano Land 1,CA,94.96,2018
+61117,Bakersfield PV 1,CA,501.857,2018
+61118,Bakersfield Industrial PV 1,CA,99.648,2018
+61119,Quichapa 1,UT,417.757,2018
+61120,Quichapa 2,UT,412.778,2018
+61121,Quichapa 3,UT,413.139,2018
+61124,Elizabeth Mines Solar 1,VT,256.026,2018
+61125,Nebraska Valley Solar Farm,VT,47.836,2018
+61126,Bedford Solar,VA,357.127,2018
+61128,Salisbury Solar,NC,0.0,2018
+61129,Wadesboro Solar,NC,264.868,2018
+61131,Tolson Solar,NC,383.744,2018
+61134,Phelps 158 Solar Farm,NC,0.0,2018
+61135,Lebanon Solar Farm (MO),MO,268.909,2018
+61138,Armstrong Solar,MN,0.0,2018
+61139,Marmas Solar CSG,MN,0.0,2018
+61140,"CF Novel Solar CSG Gardens Two, LLC",MN,97.632,2018
+61141,"CF Novel Solar CSG Gardens Eleven, LLC",MN,128.168,2018
+61142,WasecaSun,MN,0.0,2018
+61152,Intel Folsom Phase 3,CA,421.286,2018
+61156,St. Pauls Solar 2,NC,630.352,2018
+61157,Boaz Farm Solar,NC,616.963,2018
+61158,Bizzell Church Solar 2,NC,625.144,2018
+61160,MILL SOLAR 1,NC,84.051,2018
+61162,RB Manufacturing LLC Belle Mead NJ,NJ,79.803,2018
+61163,Onset East Community Solar Facility,MA,84.564,2018
+61164,Onset West Community Solar Facility,MA,83.207,2018
+61165,Columbus Solar Project,NM,266.642,2018
+61172,EE Waianae Solar Project,HI,5678.0,2018
+61173,IKEA Miami 327,FL,107.096,2018
+61174,Taurus Community Solar,MN,0.0,2018
+61175,Pegasus Community Solar,MN,176.598,2018
+61176,Antares Community Solar,MN,0.0,2018
+61177,Corvus Community Solar,MN,0.0,2018
+61178,Capella Community Solar,MN,251.031,2018
+61179,Carina Community Solar,MN,0.0,2018
+61180,Caelum Community Solar,MN,157.448,2018
+61181,Andromeda Community Solar,MN,424.831,2018
+61182,Lyra Community Solar,MN,0.0,2018
+61183,Argo Navis Community Solar,MN,0.0,2018
+61185,Pfeffers,MD,126.637,2018
+61187,Century Drive Solar Farm,NC,108.26,2018
+61192,IKEA Joliet Rooftop PV System,IL,139.405,2018
+61193,IKEA Las Vegas 462,NV,67.185,2018
+61194,"Barker Solar, LLC",NC,621.088,2018
+61195,"231 Dixon 74 Solar I, LLC",NC,268.586,2018
+61196,"Mill Pond Solar Farm, LLC",NC,555.024,2018
+61198,Merck - Upper Gwynedd Solar Array,PA,82.325,2018
+61199,T0588 Phoenix - AZ,AZ,151.823,2018
+61201,"OR Solar 3, LLC",OR,1022.421,2018
+61202,Mount Signal Solar Farm V,CA,0.0,2018
+61203,"Lahr 1, LLC",MN,370.853,2018
+61205,Bandera Electric Coop PV,TX,239.52,2018
+61206,Onyx - Allen Harim,DE,132.5,2018
+61208,Gulfport Naval Base CSG PV System,MS,356.476,2018
+61209,Sacramento Regional County Sanitation PV,CA,335.981,2018
+61210,Finger Lakes Solar I,NY,184.274,2018
+61211,IKEA Memphis 508,TN,104.184,2018
+61215,Green Beanworks C PV,CA,0.0,2018
+61216,Green Beanworks D PV,CA,0.0,2018
+61218,"Broadridge Solar, LLC",NC,655.305,2018
+61219,"Kelly Solar, LLC",NC,0.0,2018
+61220,"Spencer Farm, LLC",NC,603.778,2018
+61223,Chillicothe Solar Farm,MO,281.642,2018
+61224,"350 Clark Solar, NG, LLC",NJ,103.546,2018
+61237,"433 Purchase Solar NG, LLC",MA,173.79,2018
+61243,Old Wardour Solar,MA,320.734,2018
+61244,Shuman Solar,MA,104.031,2018
+61245,Vuelta Solar,MA,320.734,2018
+61246,ACE-Stanton PV,FL,657.294,2018
+61247,ACE-Stanton A PV,FL,538.533,2018
+61248,Glopak Solar PV Power Plant,NJ,59.746,2018
+61249,Westmont 300A,CA,244.363,2018
+61250,USPS PV,CA,785.532,2018
+61255,"Haywood Farm Solar, LLC",NC,627.648,2018
+61256,"Hood Farm Solar, LLC",NC,626.024,2018
+61257,"ZV Solar 2, LLC",NC,610.203,2018
+61258,"Innovative Solar 35, LLC",NC,251.005,2018
+61259,"Innovative Solar 59, LLC",NC,258.038,2018
+61260,"Innovative Solar 60, LLC",NC,265.814,2018
+61262,Stuttgart Solar,AR,10877.0,2018
+61264,Antelope Expansion 2,CA,0.0,2018
+61268,Kayenta Solar Project,AZ,4696.0,2018
+61271,Biltmore Solar Fields,NC,132.467,2018
+61272,Gray Hawk Solar,AZ,0.0,2018
+61274,Wilson Solar Farm 1,NC,403.418,2018
+61275,Wilson Solar Farm 2,NC,580.244,2018
+61276,Wilson Solar Farm 3,NC,1094.09,2018
+61277,Wilson Solar Farm 4,NC,1135.27,2018
+61278,Wilson Solar Farm 5,NC,1150.619,2018
+61279,Wilson Solar Farm 6,NC,1252.52,2018
+61280,Wilson Solar Farm 7,NC,1162.047,2018
+61281,Bear Creek Solar Center,OR,0.0,2018
+61283,"Bladenboro Solar, LLC",NC,643.063,2018
+61284,"Lux Solar, LLC",NC,266.353,2018
+61287,"Sun Farm V, LLC",NC,0.0,2018
+61288,"Roxboro Solar Farm, LLC",NC,593.094,2018
+61289,"River Bend Solar, LLC",MT,203.145,2018
+61290,"South Mills Solar, LLC",MT,300.88,2018
+61291,"Green Meadow Solar, LLC",MT,319.4,2018
+61292,Jackson Solar Farm,NC,1137.974,2018
+61294,Farley Road Community Solar,MA,73.885,2018
+61295,Belchertown Renewables Community Solar,MA,0.0,2018
+61296,Theodore Drive Community Solar,MA,0.0,2018
+61297,Upton Community Solar,MA,159.421,2018
+61298,Pleasantdale Road Community Solar,MA,67.041,2018
+61299,Hatfield Renewables Community Solar,MA,125.73,2018
+61307,Peterson Road Solar,MA,198.304,2018
+61308,Sampson Road Community Solar,MA,135.536,2018
+61309,IKEA Grand Prairie Rooftop PV System,TX,143.211,2018
+61310,Crittenden Solar Facility,KY,162.241,2018
+61311,Walton 1 Solar Facility,KY,119.019,2018
+61312,Walton 2 Solar Facility,KY,129.547,2018
+61313,BPU Solar Farm,KS,82.245,2018
+61314,SR Kersey,CO,436.951,2018
+61315,Golden Hills Solar,MA,352.53,2018
+61316,Higginsville Solar Farm,MO,267.169,2018
+61319,Port of LA Solar FiT Project,CA,89.947,2018
+61323,Saluda Solar II,SC,445.327,2018
+61324,Odyssey Solar,SC,1229.327,2018
+61325,Hampton Solar I,SC,934.353,2018
+61326,Cameron Solar II,SC,515.805,2018
+61327,Barnwell Solar,SC,770.145,2018
+61328,Crater Community Solar,MN,255.033,2018
+61329,Delphinus Community Solar,MN,0.0,2018
+61333,Oak Hill Solar Array,IN,0.0,2018
+61334,Volkman Road Solar Array,IN,0.0,2018
+61335,"Great Divide Solar, LLC",MT,318.983,2018
+61336,"Black Eagle Solar, LLC",MT,316.703,2018
+61337,"Magpie Solar, LLC",MT,305.289,2018
+61338,Mill Creek Solar (OR),OR,174.56,2018
+61339,Green Beanworks B PV,CA,0.0,2018
+61340,Next Generation Solar Farm,VT,65.011,2018
+61341,Grafton PV,MA,204.664,2018
+61342,Barrett PV,MA,800.741,2018
+61345,WyEast Solar,OR,0.0,2018
+61347,Long Henry Solar,NC,265.61,2018
+61348,Westmont 400A,CA,160.17,2018
+61349,Westmont 400B,CA,171.355,2018
+61350,MDFA Devens-Saratoga,MA,164.858,2018
+61351,Bear Creek Solar,NC,264.935,2018
+61352,Bondi Solar,NC,455.691,2018
+61354,Princeton Solar Project,NJ,195.772,2018
+61358,IGS Solar I - BWI5,MD,117.443,2018
+61359,IGS Solar I - EWR5,NJ,205.612,2018
+61360,IGS Solar I - EWR6,NJ,183.857,2018
+61363,Equuleus Community Solar Gardens,MN,438.338,2018
+61367,Smith & Wesson at Springfield MA PV,MA,128.498,2018
+61368,Midway Solar - TX,TX,0.0,2018
+61369,Sweetwater Solar,WY,0.0,2018
+61370,Walnut Springs Solar,TX,910.802,2018
+61371,Centaurus Solar - MA,MA,156.07,2018
+61373,Kearsarge Bellingham PV,MA,232.14,2018
+61374,Clarke Solar Power Facility,VA,1087.835,2018
+61375,Cherrydale Solar Power Facility,VA,2105.99,2018
+61376,Cedar Creek PV,NY,172.656,2018
+61377,Amazon - Patterson PV,CA,335.748,2018
+61379,DodgeSun CSG,MN,432.113,2018
+61380,Johnson Solar CSG,MN,377.798,2018
+61381,Koppelman Sun CSG,MN,420.875,2018
+61382,Lindstrom Solar CSG,MN,0.0,2018
+61383,Rengstorf Solar CSG,MN,428.786,2018
+61384,St. Cloud Solar CSG,MN,0.0,2018
+61388,AEP Jacksonville Solar Project,FL,667.103,2018
+61389,Letchworth Solar Project,NY,76.46,2018
+61397,Georgia Power at Jakin GA PV,GA,201.477,2018
+61398,Canis Major Solar Farm,CT,123.252,2018
+61399,Ashby Duffy CSG Solar Farm,MA,145.439,2018
+61403,Deep Branch Farm,NC,581.26,2018
+61404,Pikeville Farm,NC,665.178,2018
+61405,Moorings Farm 2,NC,641.51,2018
+61406,Essex Solar Center,VA,2525.869,2018
+61408,Canis Minor Solar Farm,CT,57.95,2018
+61409,Highway 56 Solar,TX,674.175,2018
+61410,Whitesboro Solar,TX,765.308,2018
+61411,Whitesboro Solar II,TX,753.281,2018
+61412,Latitude Solar Center,TN,0.0,2018
+61415,West Boylston Community Shared Solar,MA,112.574,2018
+61418,Valencia 1 Solar CA,CA,309.895,2018
+61419,One Ten Partners PV,CA,284.508,2018
+61420,Merced 1 PV,CA,0.0,2018
+61421,Madera 1 PV,CA,132.787,2018
+61422,"Southampton Solar, LLC",VA,11490.0,2018
+61423,"OR Solar 5, LLC",OR,853.912,2018
+61424,"OR Solar 8, LLC",OR,0.0,2018
+61425,Coyote Ridge Community Solar,CO,158.026,2018
+61426,Gopher CSG,MN,352.136,2018
+61427,Richmond CSG,MN,375.531,2018
+61428,Taylors Falls CSG,MN,337.618,2018
+61429,Big George PV CSG,MA,0.0,2018
+61430,"OR Solar 6, LLC",OR,1106.193,2018
+61433,SCE&G Nimitz CSG,SC,0.0,2018
+61434,SCE&G Springfield CSG,SC,0.0,2018
+61435,DG AMP Solar Coldwater,MI,0.0,2018
+61436,DG AMP Solar Orrville 3,OH,0.0,2018
+61437,DG AMP Solar Versailles,OH,104.675,2018
+61438,DG AMP Solar Jackson Center,OH,0.0,2018
+61439,Panasonic Carport Solar,CO,115.684,2018
+61441,Denver Braswell PV,GA,42.424,2018
+61445,RE Gaskell West 1 LLC,CA,0.0,2018
+61450,Farmington Solar Farm,MO,0.0,2018
+61451,Northfield Holdco CSG,MN,380.981,2018
+61452,Waterford Holdco CSG,MN,194.398,2018
+61453,B.R. Corcoran CSG,MN,378.811,2018
+61454,B.R. Sartell CSG,MN,176.02,2018
+61455,B.R. Sauk Rapids CSG,MN,387.398,2018
+61456,Montgomery Winsted CSG,MN,235.496,2018
+61457,Palmer Solar Center,VA,687.673,2018
+61458,Martin Solar Center,VA,585.753,2018
+61459,Georgia Power at Swainsboro,GA,419.478,2018
+61460,IOS - MEW Phase 1,ME,211.72,2018
+61461,North Smithfield Solar Power 1,RI,0.0,2018
+61462,SR Platte Solar Farm,CO,2010.397,2018
+61463,Vandenberg Solar Project,CA,2119.427,2018
+61465,IGS Solar I - BWI2,MD,165.541,2018
+61466,IOS - ERW9,NJ,500.189,2018
+61467,City of Lexington,NE,321.745,2018
+61468,Valdosta Prison,GA,147.152,2018
+61469,Lichtenthal,NY,0.0,2018
+61470,Call Farms 1,NY,0.0,2018
+61471,Call Farms 3,NY,0.0,2018
+61472,San Luis Solar Garden,CO,173.682,2018
+61473,Hopewell Valley High School,NJ,46.053,2018
+61478,"SunE Feely 1 CSG, LLC",MN,0.0,2018
+61483,"Cottage Grove CSG, LLC",MN,0.0,2018
+61484,"Fox CSG, LLC",MN,0.0,2018
+61485,"SunE Stolee CSG, LLC",MN,0.0,2018
+61486,"Wyoming 2 CSG, LLC",MN,0.0,2018
+61487,SL Babylon,NY,798.678,2018
+61489,Cameron Solar,SC,1677.452,2018
+61490,Estill Solar,SC,1434.636,2018
+61491,First Citizens Bank,NC,78.304,2018
+61493,Harvest Moon Renewable Energy Company,TX,34.26,2018
+61494,Wright Cuddyer CSG,MN,0.0,2018
+61495,Carver Gladden CSG,MN,0.0,2018
+61496,Adams Solar Center,OR,0.0,2018
+61497,Elbe Solar Center,OR,0.0,2018
+61498,Hampton Solar 2,SC,1916.402,2018
+61499,CED Foster,RI,169.36,2018
+61500,Porter Way Community Solar Garden,MN,0.0,2018
+61504,RJC I CSG,MN,0.0,2018
+61505,Huneke I CSG,MN,0.0,2018
+61506,Krause CSG,MN,0.0,2018
+61507,DG New Jersey Solar RLS Logistics,NJ,261.444,2018
+61509,Monroe County Sites A & B,NY,267.49,2018
+61510,"Monroe County Sites C, D, & E",NY,522.415,2018
+61512,"Bullock Solar, LLC",NC,6969.6,2018
+61513,Marlin Solar,TX,715.821,2018
+61514,North Gainesville Solar,TX,703.87,2018
+61515,DG Camden LLC Holtec,NJ,237.677,2018
+61516,School Sisters CSG,MN,0.0,2018
+61518,301 Chestnut Solar NG,MA,109.516,2018
+61519,Baker Point,MD,872.003,2018
+61520,Rosewood Solar,NC,262.972,2018
+61521,Swamp Fox Solar,SC,1487.33,2018
+61522,Champion Solar,SC,1554.345,2018
+61523,Haley Solar,SC,1215.671,2018
+61524,Whitewright Solar,TX,1552.849,2018
+61525,ABD Farms,NC,584.911,2018
+61526,Antanavica Solar,MA,0.0,2018
+61527,Bakatsias Solar,NC,468.538,2018
+61528,Bayboro Solar Farm,NC,384.081,2018
+61529,Estill Solar II,SC,1060.522,2018
+61530,Gaston Solar I - SC,SC,0.0,2018
+61532,Leon Solar,TX,1476.638,2018
+61533,Mustang Solar,NC,0.0,2018
+61534,Old Caroleen Solar Farm,NC,0.0,2018
+61535,Statesville Solar,NC,601.207,2018
+61536,Wakefield Solar,NC,641.51,2018
+61537,Weston Landfill Solar,MA,134.808,2018
+61538,Braintree Landfill Solar,MA,74.758,2018
+61539,GELD Solar Farm,MA,165.683,2018
+61541,Town of Rocky Hill,CT,0.0,2018
+61542,"PopeSun CSG, LLC",MN,257.831,2018
+61543,"CF Novel Solar CSG Gardens Five, LLC",MN,175.153,2018
+61544,"LeSun CSG, LLC",MN,52.483,2018
+61545,"CGSun, LLC Community Solar",MN,205.107,2018
+61547,"WrightSun CSG, LLC",MN,20.598,2018
+61548,"CF Novel Solar CSG Gardens Seven, LLC",MN,92.374,2018
+61550,NRG DG Haverhill CSG,MA,690.562,2018
+61552,Fort Detrick Solar PV,MD,1412.189,2018
+61553,Klamath Falls Solar 2 CSG,OR,253.066,2018
+61554,Comer Solar,GA,283.175,2018
+61555,NRG DG Crystal Spring CSG,MA,882.51,2018
+61556,Facebook 1 Solar Energy Center,NM,1377.459,2018
+61557,Facebook 2 Solar Energy Center,NM,0.0,2018
+61558,Facebook 3 Solar Energy Center,NM,0.0,2018
+61559,Woodline Solar,OR,670.209,2018
+61560,Eagle Point Solar,OR,862.824,2018
+61561,Bladen Solar,NC,7056.72,2018
+61562,Falmouth Landfill Solar,MA,236.17,2018
+61563,Denver Metro Solar,CO,192.303,2018
+61566,El Dorado Springs Solar Farm,MO,0.0,2018
+61570,Veseli Community Solar Garden,MN,0.0,2018
+61571,New Germany Community Solar Garden,MN,0.0,2018
+61572,Lake Waconia Community Solar Garden,MN,0.0,2018
+61573,Lake Waconia IV Community Solar Garden,MN,0.0,2018
+61574,Zumbro Community Solar Garden,MN,0.0,2018
+61575,Anheuser-Busch Baldwinsville,NY,0.0,2018
+61576,Columbia University - Johnson Farms,NY,0.0,2018
+61577,Time Warner Cable Enterprises - Martino,NY,0.0,2018
+61578,Columbia University - Minisink,NY,0.0,2018
+61579,St. Lawerence University - Sutton,NY,0.0,2018
+61580,"Tumbleweed Solar, LLC",OR,949.597,2018
+61581,"Davis Lane Solar, LLC",NC,601.073,2018
+61585,Scandia CSG,MN,455.75,2018
+61586,MontSun Community Solar,MN,397.898,2018
+61587,WaveSun Community Solar,MN,412.482,2018
+61588,Independence II Solar Farm,MO,0.0,2018
+61590,NRG DG Foxborough Elm CSG,MA,149.953,2018
+61591,Town of Foxborough - Landfill (SREC II) CSG,MA,266.872,2018
+61593,Westmont 301,CA,146.292,2018
+61594,Westmont 401,CA,228.489,2018
+61595,Flambeau Solar Partners,WI,179.598,2018
+61596,Citizens Agawam Landfill Solar,MA,138.449,2018
+61597,Norton Landfill Solar,MA,113.74,2018
+61598,Tyngsborough Solar,MA,202.576,2018
+61599,"New Road Solar, LLC",NJ,0.0,2018
+61600,Old Bridge Solar Farm,NJ,0.0,2018
+61601,Raritan Solar - 53 Highway,NJ,0.0,2018
+61602,CED Chicopee Solar,MA,223.597,2018
+61603,UMASS,MA,277.48,2018
+61604,Camden CSD Solar Array,NY,148.592,2018
+61605,San Luis Valley Solar Array,CO,335.792,2018
+61606,Vilas Solar Array,CO,380.042,2018
+61607,Stenner Creek Solar,CA,0.0,2018
+61608,Montgomery County Solar,MD,0.0,2018
+61610,NC 102 Project LLC,NC,0.0,2018
+61612,"WED Kingstown Solar I, LLC - West",RI,61.883,2018
+61613,WED Stilson Solar,RI,92.916,2018
+61614,Cyril,OK,756.37,2018
+61615,Hinton,OK,462.374,2018
+61616,Marietta,OK,416.385,2018
+61617,Pine Ridge,OK,409.495,2018
+61618,Tuttle,OK,629.934,2018
+61619,CDCR (CA) - Solano State Prison,CA,113.525,2018
+61620,CDCR (CA) - Corcoran State Prison,CA,142.348,2018
+61621,CDCR (CA) - Wasco State Prison,CA,164.301,2018
+61622,WED Kingstown Solar I - East Array,RI,135.458,2018
+61625,West Moore Solar II,TX,0.0,2018
+61626,Dundas Solar Holdings LLC CSG,MN,0.0,2018
+61627,Waterville Solar Holdings LLC,MN,0.0,2018
+61628,Kilroy Solar,CA,86.745,2018
+61629,West Brookfield Solar - Gilbertsville Rd CSG,MA,271.996,2018
+61630,William G Mennen Sports Solar,NJ,82.565,2018
+61631,"Chiloquin Solar, LLC",OR,925.306,2018
+61633,NRG DG Tufts Science LLC CSG,MA,58.301,2018
+61634,NRG DG Dighton LLC CSG,MA,225.636,2018
+61635,NRG DG Tufts Knoll LLC CSG,MA,130.731,2018
+61636,NRG DG Webster LLC CSG,MA,356.512,2018
+61637,Denison Solar Array,OH,110.938,2018
+61647,New Orleans Solar Power Plant,LA,113.703,2018
+61654,Balm Solar,FL,0.0,2018
+61656,Grange Hall Solar,FL,0.0,2018
+61658,"Cougar Solar, LLC",NC,268.788,2018
+61662,Carrizozo Solar,NM,0.0,2018
+61663,Lithia Solar,FL,0.0,2018
+61665,Payne Creek Solar,FL,0.0,2018
+61669,Scandia Community Solar Garden,MN,0.0,2018
+61670,RJC II Community Solar Garden,MN,0.0,2018
+61671,Betcher Community Solar Garden,MN,0.0,2018
+61672,Sherburne Community Solar,MN,0.0,2018
+61678,Pinal Central Energy Center,AZ,0.0,2018
+61680,Tatanka Wi,MN,546.389,2018
+61681,Middle Daisy,NM,708.729,2018
+61682,USG 1,CA,76.256,2018
+61683,USG 2,CA,80.06,2018
+61686,Johnson 1 Community Solar,MN,0.0,2018
+61689,Grimm Community Solar,MN,0.0,2018
+61690,Foreman's Hill Community Solar,MN,0.0,2018
+61692,IVC Solar,CA,160.728,2018
+61693,Buckleberry Solar,NC,0.0,2018
+61694,Lockheed Martin Solar,FL,160.182,2018
+61695,Johnson II Community Solar,MN,0.0,2018
+61697,Ivory Solar,TX,0.0,2018
+61699,Otarre Solar Park,SC,187.123,2018
+61700,PowerFin Kingsbery,TX,0.0,2018
+61703,Sikorsky Aircraft CHP,CT,4.046,2018
+61705,Arcturus Community Solar,MN,0.0,2018
+61706,Auriga Community Solar,MN,0.0,2018
+61708,Sagitta Community Solar,MN,0.0,2018
+61709,Libra Community Solar,MN,0.0,2018
+61713,Leo Community Solar,MN,0.0,2018
+61717,"IRE Solar I, LLC",NY,65.2,2018
+61718,Aerolease,CA,0.0,2018
+61719,"CJ Solar I, LLC",NY,0.0,2018
+61720,"COU Solar I, LLC",NY,0.0,2018
+61724,Onyx - Saratoga Springs Landfill Solar CSG,NY,159.56,2018
+61725,Madison County,NY,153.334,2018
+61726,Onyx - Pembroke Landfill Solar,MA,167.964,2018
+61727,Onyx - Brockton Thatcher Landfill Solar CSG,MA,257.869,2018
+61728,Barrett Farm Solar - Phase I,CT,91.519,2018
+61729,Richmond Solar Site 2,IN,0.0,2018
+61730,MA Solar Storage 1,MA,0.0,2018
+61731,"Solten Plainville 6000, LLC",MA,353.988,2018
+61732,Randolph,MA,271.946,2018
+61733,Haywood Solar,TN,364.328,2018
+61736,Woods Hill Solar,CT,0.0,2018
+61738,GWCC PV Solar Farm,MD,132.031,2018
+61740,Gratis Road Solar Facility,GA,390.706,2018
+61744,L'Oreal Solar - Florence,KY,90.573,2018
+61748,"Southern Current One, LLC",SC,1255.173,2018
+61750,Wistaria Ranch Solar,CA,0.0,2018
+61751,Rotor Clip,NJ,0.0,2018
+61752,Quincy II Solar Garden,CO,0.0,2018
+61753,Imboden Solar Garden,CO,0.0,2018
+61755,"East Acres Solar NG, LLC",MA,203.79,2018
+61759,Covington Solar Farm,OK,0.0,2018
+61762,Sherburne North Project CSG,MN,0.0,2018
+61764,Gore Mountain Solar II,NY,157.957,2018
+61765,HGS Solar I,NY,178.348,2018
+61769,Syncarpha Hancock I CSG,MA,126.07,2018
+61770,Syncarpha Hancock II CSG,MA,125.972,2018
+61771,Syncarpha Hancock III CSG,MA,67.819,2018
+61774,"Syncarpha Still River, LLC CSG",MA,163.79,2018
+61791,Stage Gulch Solar,CA,0.0,2018
+61792,Lavio Solar,CA,0.0,2018
+61793,Heyer CSG,MN,0.0,2018
+61798,Prairie Sky Solar Farm,KS,89.675,2018
+61799,Rensselaer Solar Site 2,IN,0.0,2018
+61800,DG AMP Solar Smyrna,DE,0.0,2018
+61804,City of Rochester Solar,NY,165.78,2018
+61805,DG AMP Solar Piqua Staunton,OH,0.0,2018
+61807,Hamilton Solar Power Plant,FL,0.0,2018
+61809,"EGP Stillwater Solar PV II, LLC",NV,0.0,2018
+61810,Chisum,TX,0.0,2018
+61811,Titan Solar,CO,0.0,2018
+61813,"Ranchland Solar, LLC",NC,0.0,2018
+61814,Kearsarge Concord II,MA,324.472,2018
+61815,Kearsarge Granby,MA,175.925,2018
+61816,IKEA Oak Creek Rooftop PV System,WI,0.0,2018
+61817,Big Lake Project CSG,MN,0.0,2018
+61818,DG AMP Solar Brewster,OH,0.0,2018
+61819,IKEA Conshohocken Rooftop PV System,PA,51.862,2018
+61820,IKEA New Haven Rooftop PV &  Fuel Cell,CT,33.827,2018
+61821,IKEA Jacksonville Rooftop PV System,FL,168.531,2018
+61822,"Princeton Energy Center, LLC",NJ,12.388,2018
+61824,Target Shafter,CA,0.0,2018
+61825,Dignity - Siena Campus,NV,0.0,2018
+61826,O'Fallon Renewable Energy Center,MO,381.9,2018
+61827,Dayton Cutoff Solar,OR,133.553,2018
+61828,Valley Creek Solar,OR,172.851,2018
+61829,Silverton Solar,OR,176.037,2018
+61830,Sheep Solar,OR,181.441,2018
+61831,Colton Solar,OR,93.561,2018
+61832,Interstate Solar,OR,175.251,2018
+61833,Freedom Solar,SC,612.864,2018
+61834,Soboba Community Solar Project,CA,88.879,2018
+61835,Grand Ronde Solar,OR,196.819,2018
+61839,FECC Solar Benton,AR,115.351,2018
+61842,"Sun Farm VI, LLC",NC,0.0,2018
+61843,SeaWorld Aquatica,CA,0.0,2018
+61847,Broadalbin,NY,0.0,2018
+61849,Danville,VA,0.0,2018
+61862,Dignity - San Martin,NV,0.0,2018
+61863,Duanesburg,NY,0.0,2018
+61864,"Dix Solar, L.L.C",NJ,1188.562,2018
+61867,Bovine,TX,0.0,2018
+61868,Bronson,TX,0.0,2018
+61869,Scenic Hill Solar III,AR,786.255,2018
+61870,"Montevideo Solar LLC, CSG",MN,0.0,2018
+61871,Sterling Solar (TX),TX,0.0,2018
+61873,Yellow Jacket,TX,0.0,2018
+61874,Eddy II,TX,0.0,2018
+61877,"Hanover Solar, LLC",NC,0.0,2018
+61879,Bartow Solar Energy LLC,FL,0.0,2018
+61881,Morning View,NC,0.0,2018
+61882,Copperfield,NC,0.0,2018
+61883,Hopewell Friends,NC,0.0,2018
+61884,Kearney NPPD Solar Project,NE,534.619,2018
+61885,Staunton,IN,0.0,2018
+61886,Bar D,CO,0.0,2018
+61887,Fort Bliss (DEA EPIC),TX,0.0,2018
+61888,Johnstown,NY,0.0,2018
+61893,BNB Camden Solar,NJ,302.876,2018
+61894,National Raisin,CA,242.274,2018
+61895,Toyota HQ Plan,TX,807.87,2018
+61898,Solean Solar Project,NY,443.111,2018
+61899,Lincoln Ave Solar Project,NY,0.0,2018
+61900,Blydenburgh Solar Project,NY,0.0,2018
+61901,Redstone Arsenal,AL,1027.891,2018
+61902,Holtsville Solar Project,NY,102.421,2018
+61903,Sharon Springs,NY,0.0,2018
+61904,Amsterdam North,NY,0.0,2018
+61905,Amsterdam South,NY,0.0,2018
+61907,Springfield Solar Project,NJ,0.0,2018
+61914,Susquehanna University Solar,PA,0.0,2018
+61915,Bowie State Solar,MD,0.0,2018
+61917,Kearsarge Oppenheim CSG,NY,0.0,2018
+61922,Sunlight Beacon,NY,0.0,2018
+61924,"Cumblerland Land Holdings, LLC",AL,0.0,2018
+61928,Saint Albans Solar,VT,0.0,2018
+61933,Adams Nielson Solar,WA,0.0,2018
+61934,WHA Southbridge Solar Park,DE,0.0,2018
+61936,Abbot Solar,SC,0.0,2018
+61939,Blacktip Solar,SC,0.0,2018
+61941,Bond Solar,SC,0.0,2018
+61942,Gary Solar,SC,0.0,2018
+61944,Jessamine Solar,SC,0.0,2018
+61947,River Solar,SC,0.0,2018
+61948,Sapphire Solar,SC,0.0,2018
+61949,South Solar,SC,0.0,2018
+61952,Whitt Solar,SC,0.0,2018
+61953,Willis Solar,SC,0.0,2018
+61954,Delta Solar Power I,MI,0.0,2018
+61955,Delta Solar Power II,MI,0.0,2018
+61956,MCRD Parris Island PV,SC,0.0,2018
+61958,Broadalbin-Perth Solar,NY,0.0,2018
+61959,"Coolidge Solar 1, LLC",VT,0.0,2018
+61960,Atood II,SC,0.0,2018
+61961,Gaston II,SC,0.0,2018
+61965,"Quakertown Solar Farm, LLC",NJ,0.0,2018
+61971,Corcoran CSG,MN,0.0,2018
+61973,Blackville Solar II,SC,1.799,2018
+61976,Peony Solar,SC,0.0,2018
+61977,Cornillie,MN,0.0,2018
+61978,Pinesage,NC,0.0,2018
+61979,Syncarpha Prinsburg CSG (Ledeboer),MN,0.0,2018
+61980,Syncarpha Clara City CSG I (Stamer),MN,0.0,2018
+61983,Cottage Grove Project CSG,MN,0.0,2018
+61988,Citrus Ridge Solar,FL,0.0,2018
+61989,Pacific Ethanol Madera Solar Array,CA,0.0,2018
+61990,TAC-Distributed Energy Resource Int.,IL,7.99,2018
+61993,Gavilan District College Solar Project,CA,0.0,2018
+61995,UC Merced Solar,CA,0.0,2018
+61997,USS Big Lake 1 Solar CSG,MN,0.0,2018
+61998,USS Good Solar CSG,MN,0.0,2018
+61999,USS Kasch Solar CSG,MN,0.0,2018
+62000,USS Rockpoint Solar CSG,MN,0.0,2018
+62010,Gibbon Solar,MN,0.0,2018
+62016,UC Riverside Lots 30 & 32,CA,321.36,2018
+62018,Page Solar,NC,0.0,2018
+62020,Stanford Campus Solar,CA,315.558,2018
+62021,Franklin Solar,CT,0.0,2018
+62023,Wilson Solar,CT,0.0,2018
+62024,Jefferson Solar,CT,44.16,2018
+62025,Hamilton Solar,CT,0.0,2018
+62026,Adams Solar,CT,0.0,2018
+62027,Caldwell Wastewater Treatment Plant,NJ,54.233,2018
+62028,CSU Long Beach Lots 7 & 14,CA,356.309,2018
+62029,Enfield Community Solar,NY,139.406,2018
+62034,Baer Road CSG,NY,157.069,2018
+62039,Santa Rosa Junior College Petaluma Solar,CA,0.0,2018
+62041,Cuyahoga County Landfill,OH,0.0,2018
+62042,USS Solar Rapids CSG,MN,0.0,2018
+62043,First Baptist Church of Glenarden,MD,0.0,2018
+62044,USS Solar Dawn CSG,MN,0.0,2018
+62045,USS Norelius Solar CSG,MN,0.0,2018
+62046,USS Nillie Corn Solar CSG,MN,0.0,2018
+62047,USS JJ Solar CSG,MN,0.0,2018
+62048,USS Dubhe Solar CSG,MN,0.0,2018
+62049,USS Brockway Solar CSG,MN,0.0,2018
+62055,Wareham Solar PV,MA,0.0,2018
+62056,Lancaster,CA,0.0,2018
+62059,East Longmeadow Solar PV,MA,0.0,2018
+62060,Hampton MN GRE,MN,0.0,2018
+62061,Anoka County MN CONX,MN,0.0,2018
+62062,Athens MN CONX,MN,0.0,2018
+62074,"Bd of Educ of Queen Anne's Cnty, Cnty HS",MD,0.0,2018
+62075,Pima Community College,AZ,159.1,2018
+62076,Town of Branford,CT,0.0,2018
+62077,Blue Shld Of Cal- El Dorado Hlls Mtr B,CA,0.0,2018
+62082,Southwick Solar PV,MA,0.0,2018
+62088,Schultz CSG,MN,0.0,2018
+62090,Sunderland Solar PV,MA,0.0,2018
+62091,Hatfield Solar PV,MA,0.0,2018
+62092,Montague Site 36-Grosolar,MA,0.0,2018
+62093,East Springfield Solar PV,MA,0.0,2018
+62095,Quarter Horse Solar,NC,0.0,2018
+62096,Atkinson Solar II,NC,0.0,2018
+62097,Ludlow Site 72 - Conti,MA,0.0,2018
+62098,Tiller CSG,MN,0.0,2018
+62099,Hammer CSG,MN,0.0,2018
+62100,Warrenton I Solar,NC,0.0,2018
+62101,Bladenboro Solar 2,NC,0.0,2018
+62102,Sadiebrook NC Solar,NC,0.0,2018
+62104,Lane Solar,NC,0.0,2018
+62105,Monticello Project CSG,MN,0.0,2018
+62114,Roseville Solar,CA,0.0,2018
+62119,University Park Solar,PA,0.0,2018
+62131,"Red Toad 4451 Buffalo Road, LLC",NC,0.0,2018
+62136,"Arthur Solar, LLC",NC,0.0,2018
+62137,Eichtens II CSG,MN,0.0,2018
+62138,Barone CSG,MN,0.0,2018
+62139,Huneke II CSG,MN,0.0,2018
+62140,Puller Solar,VA,0.0,2018
+62143,MSC-GreyCloud01 Community Solar,MN,0.0,2018
+62144,MSC-Scandia01 CSG,MN,0.0,2018
+62145,Minisink Solar 1 LLC,NY,0.0,2018
+62146,Minisink Community Solar 2 LLC,NY,0.0,2018
+62149,Syncarpha Eagle Nest,NM,0.0,2018
+62150,Chaffey College Rancho Cucamonga Campus,CA,292.4,2018
+62167,County Home Solar LLC,NC,0.0,2018
+62168,Church Road Solar LLC,NC,0.0,2018
+62170,Ballston Solar LLC,OR,0.0,2018
+62171,Labish Solar LLC,OR,0.0,2018
+62173,SR Jonesborough,TN,0.0,2018
+62191,CNMEC Solar Energy Center,NM,0.0,2018
+62193,Winegar CSG,MN,0.0,2018
+62194,Bolduan CSG,MN,0.0,2018
+62195,Guse CSG,MN,0.0,2018
+62196,"Hadley 2 Solar, LLC",MA,125.246,2018
+62197,East Bridgewater Solar,MA,163.402,2018
+62198,"Griffin Road Solar, LLC",MA,0.0,2018
+62199,"Ashby Solar, LLC",MA,0.0,2018
+62201,Dudley Solar,MA,129.566,2018
+62203,"Monson Solar, LLC",MA,149.953,2018
+62204,"Red Toad 5840 Buffalo Road, LLC",NC,0.0,2018
+62205,"Nickelson Solar, LLC",NC,0.0,2018
+62208,NIST Solar,MD,0.0,2018
+62224,Oak Leaf Solar XXVII LLC,CO,0.0,2018
+62225,Hunterdon Health System Solar Project,NJ,0.0,2018
+62226,"Westminster Renewables, LLC",MA,0.0,2018
+62228,Otis Elevator Company Solar,SC,0.0,2018
+62239,Oak Leaf Solar XXX LLC (CSG),CO,0.0,2018
+62241,NorWest Energy 9 LLC,OR,0.0,2018
+62242,County of San Diego SBRC,CA,0.0,2018
+62243,Oak Leaf Solar XXI (CSG),CO,0.0,2018
+62244,Oak Leaf Solar XXXI LLC (CSG),CO,0.0,2018
+62245,Oak Leaf Solar XXV LLC (CSG),CO,0.0,2018
+62246,Target Woodland Solar Project,CA,0.0,2018
+62260,Trout Creek Solar,CO,0.0,2018
+62264,Pittsfield 44 - M&W PV,MA,0.0,2018
+62265,Lee Site 31 Solar,MA,0.0,2018
+62266,Plymouth Solar,MA,0.0,2018
+62267,Held Solar Project,MN,0.0,2018
+62268,"NorWest Energy 4, LLC",OR,1.016,2018
+62272,Bly Solar Center,OR,0.0,2018
+62274,Liberty HS Solar Project,CA,0.0,2018
+62275,Frontier HS Solar Project,CA,0.0,2018
+62286,Xebec 1,CA,0.0,2018
+62287,Francisco St. Solar,CA,0.0,2018
+62301,Richmond NMCA,RI,0.0,2018
+62302,Founders Homestead Farms Solar,RI,0.0,2018
+62303,Mattas Farms,NY,0.0,2018
+62304,Woodleaf Solar Facility,NC,0.0,2018
+62321,Cedar Falls Solar Farm,IA,123.103,2018
+62323,Macy's MD Joppa Solar Project,MD,180.13,2018
+62324,Dynamic - Walpole,MA,140.681,2018
+62325,46 Meadowlands Parkway,NJ,0.0,2018
+62326,77 Metro Way,NJ,0.0,2018
+62340,"Aulander Holloman Solar, LLC",NC,0.0,2018
+62363,Barre Solar III LLC,MA,0.0,2018
+62368,BWC Origination 18,MA,0.0,2018
+62369,BWC Gibbs Brook,MA,0.0,2018
+62370,BWC Wareham River,MA,0.0,2018
+62371,BWC Harlow Brook,MA,0.0,2018
+62372,BWC Pocasset River,MA,0.0,2018
+62378,CFW Solar X LLC - Vaughn,CA,0.0,2018
+62395,Bell Bay Solar Farm,SC,0.0,2018
+62405,UMCES Ground Mount,MD,0.0,2018
+62406,City of Gallup Solar,NM,0.0,2018
+62468,Music City Community Solar,TN,0.0,2018
+62503,Winchendon Landfill Solar,MA,0.0,2018
+62539,HCE Moore I,NC,0.0,2018
+62540,Three Bridge,NC,0.0,2018
+62549,Kearsarge Johnstown 1,NY,0.0,2018
+62550,Kearsarge GB,MA,0.0,2018
+62551,Kearsarge SKSC1 LLC,RI,0.0,2018
+62552,Kearsarge Uxbridge,MA,0.0,2018
+62556,Kearsarge Johnstown 2,NY,0.0,2018
+62557,Kearsarge Montague,MA,0.0,2018
+62558,Kearsarge SKSC2 LLC,RI,0.0,2018
+62578,Preferred Freezer San Leandro,CA,295.554,2018
+62580,Route 14A CDG Solar North and South LLC,NY,0.0,2018
+62583,Tanglewood Circle Solar 1 LLC,MA,0.0,2018
+62611,PFMG Solar Grossmont Helix LLC,CA,0.0,2018
+62612,USAA Black Bear Energy,NJ,0.0,2018
+62613,CBP Solar,NY,0.0,2018
+62614,Kinder Morgan Fordham,NY,0.0,2018
+62615,ALDI DC 2,CT,0.0,2018
+62616,CCG Marketing,NJ,0.0,2018
+62628,APG Old Bayside,MD,0.0,2018
+62629,APG New Chesapeake,MD,0.0,2018
+62639,Manchester Community College East,CT,0.0,2018
+62640,Manchester Community College North,CT,0.0,2018
+62646,Washburn Road Solar,MA,0.0,2018
+62663,Gilcrest Solar,CO,0.0,2018
+62664,Quincy Solar,CO,0.0,2018
+62690,Guadalupe Solar Farm,CA,0.0,2018
+62692,Sandy Solar,NC,0.0,2018
+62693,Chowan Jehu Solar,NC,0.0,2018
+62712,Burlington Coat Factory Solar,NJ,0.0,2018
+62713,DSM Nutritional Products Solar,NJ,0.0,2018
+62775,Wildberry,TN,0.0,2018
+62777,Ulster County Solar,NY,0.0,2018
+62778,Hecate Energy Blair Road LLC,FL,449.595,2018
+62784,Franklin Solar Site,NY,0.0,2018
+62785,Malone Solar Site,NY,0.0,2018
+62805,Bloomington Solar I,UT,0.0,2018
+62810,"RIT Henrietta Solar 1, LLC",NY,0.0,2018
+99999,State-Fuel Level Increment,GA,18498.448,2018

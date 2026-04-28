@@ -1,0 +1,23 @@
+# Solar Performance Dashboard — Dependencies
+
+# Core data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Dashboard
+streamlit>=1.35.0
+
+# Visualization
+plotly>=5.18.0
+
+# Anthropic Claude SDK (chatbot + agent)
+anthropic>=0.40.0
+
+# ML — anomaly detection
+scikit-learn>=1.4.0
+
+# Finance / numerics (numpy_financial for IRR fallback)
+numpy-financial>=1.0.0
+
+# Environment
+python-dotenv>=1.0.0

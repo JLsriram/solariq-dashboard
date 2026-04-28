@@ -1,0 +1,8 @@
+region,states,ppa_median,ppa_p25,ppa_p75
+Southwest,"AZ,NV,NM,UT,CO",28,22,36
+California,CA,30,24,40
+Texas,TX,40,33,48
+Southeast,"FL,GA,NC,SC,VA",55,44,68
+Midwest,"OH,IN,IL,MI,MN",50,42,62
+Northeast,"NY,MA,NJ,CT,PA",72,58,88
+Other,,50,38,65
